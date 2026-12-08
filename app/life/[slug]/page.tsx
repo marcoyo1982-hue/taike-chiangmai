@@ -32,6 +32,8 @@ export default async function LifeDetailPage({
     notFound();
   }
 
+  const showSideBySide = Boolean(article.source && article.gallery.length);
+
   return (
     <main className="mx-auto max-w-5xl px-6 py-16">
       <Breadcrumb title={article.title} category={{ name: "生活", href: "/life" }} />
@@ -44,7 +46,8 @@ export default async function LifeDetailPage({
       </p>
       <p className="mt-4 text-sm text-gray-500">發布日期：<time dateTime={article.date}>{article.date}</time></p>
 
-      {["chiangmai-cost-of-living-real-budget", "thailand-flower-offerings-guide"].includes(article.slug) ? null : article.sections ? <Image
+      <div className={showSideBySide ? "mt-10 grid items-start gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]" : undefined}>
+      {(article.source && article.video && !article.gallery.length) || ["chiangmai-cost-of-living-real-budget", "thailand-flower-offerings-guide"].includes(article.slug) ? null : article.sections ? <Image
         src={`/images/life/${article.slug}/${article.cover}`}
         alt={article.title}
         width={1122}
@@ -54,10 +57,10 @@ export default async function LifeDetailPage({
       /> : <img
   src={`/images/life/${article.slug}/${article.cover}`}
   alt={article.title}
-  className={article.preserveMedia ? "mx-auto mt-10 max-h-[75vh] max-w-full rounded-3xl object-contain" : "mt-10 max-h-[500px] w-full rounded-3xl object-cover"}
+  className={article.preserveMedia ? "mx-auto h-auto w-full max-w-lg rounded-3xl object-contain" : "mt-10 max-h-[500px] w-full rounded-3xl object-cover"}
 />}
 
-      <section className="mt-16">
+      <section className={showSideBySide ? "min-w-0" : "mt-16"}>
         <h2 className="text-3xl font-bold">
           文章內容
         </h2>
@@ -71,6 +74,24 @@ export default async function LifeDetailPage({
           </div>)}
         </div> : <ArticleBody text={article.description} />}
       </section>
+      </div>
+
+      {article.source && article.gallery.length > 0 && (
+        <section className="mx-auto mt-12">
+          <h2 className="mb-6 text-2xl font-bold">原貼文圖集</h2>
+          <div className="grid items-start gap-6 md:grid-cols-2">
+            {article.gallery.map((file, index) => {
+              const src = `/images/life/${slug}/${file}`;
+              const alt = `${article.title}，圖 ${index + 2}`;
+              return (
+                <a key={file} href={src} target="_blank" rel="noopener noreferrer" className="block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700">
+                  <Image src={src} alt={alt} width={1122} height={1402} sizes="(max-width: 768px) calc(100vw - 48px), 488px" className="h-auto w-full rounded-2xl" />
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {article.video && (
         <video controls playsInline preload="metadata" aria-label={article.title} poster={`/images/life/${slug}/${article.cover}`} src={`/images/life/${slug}/${article.video}`} className="mx-auto mt-10 block max-h-[80vh] max-w-full rounded-2xl" />
