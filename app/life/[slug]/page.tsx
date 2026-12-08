@@ -33,6 +33,16 @@ export default async function LifeDetailPage({
   }
 
   const showSideBySide = Boolean(article.source && article.gallery.length);
+  const galleryBelowCover = article.slug === "thai-noodle-types";
+  const galleryImages = article.gallery.map((file, index) => {
+    const src = `/images/life/${slug}/${file}`;
+    const alt = `${article.title}，圖 ${index + 2}`;
+    return (
+      <a key={file} href={src} target="_blank" rel="noopener noreferrer" className="block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700">
+        <Image src={src} alt={alt} width={1122} height={1402} sizes={galleryBelowCover ? "(max-width: 768px) calc(100vw - 48px), 380px" : "(max-width: 768px) calc(100vw - 48px), 488px"} className="h-auto w-full rounded-2xl" />
+      </a>
+    );
+  });
 
   return (
     <main className="mx-auto max-w-5xl px-6 py-16">
@@ -47,48 +57,43 @@ export default async function LifeDetailPage({
       <p className="mt-4 text-sm text-gray-500">發布日期：<time dateTime={article.date}>{article.date}</time></p>
 
       <div className={showSideBySide ? "mt-10 grid items-start gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]" : undefined}>
-      {(article.source && article.video && !article.gallery.length) || ["chiangmai-cost-of-living-real-budget", "thailand-flower-offerings-guide"].includes(article.slug) ? null : article.sections ? <Image
-        src={`/images/life/${article.slug}/${article.cover}`}
-        alt={article.title}
-        width={1122}
-        height={1402}
-        sizes="(max-width: 768px) 100vw, 672px"
-        className="mx-auto mt-10 h-auto w-full max-w-2xl rounded-2xl"
-      /> : <img
-  src={`/images/life/${article.slug}/${article.cover}`}
-  alt={article.title}
-  className={article.preserveMedia ? "mx-auto h-auto w-full max-w-lg rounded-3xl object-contain" : "mt-10 max-h-[500px] w-full rounded-3xl object-cover"}
-/>}
+        <div className="min-w-0">
+          {(article.source && article.video && !article.gallery.length) || ["chiangmai-cost-of-living-real-budget", "thailand-flower-offerings-guide"].includes(article.slug) ? null : article.sections ? <Image
+          src={`/images/life/${article.slug}/${article.cover}`}
+          alt={article.title}
+          width={1122}
+          height={1402}
+          sizes="(max-width: 768px) 100vw, 672px"
+          className="mx-auto mt-10 h-auto w-full max-w-2xl rounded-2xl"
+        /> : <img
+            src={`/images/life/${article.slug}/${article.cover}`}
+            alt={article.title}
+            className={article.preserveMedia ? "mx-auto h-auto w-full max-w-lg rounded-3xl object-contain" : "mt-10 max-h-[500px] w-full rounded-3xl object-cover"}
+          />}
+          {galleryBelowCover && <div className="mt-6 space-y-6">{galleryImages}</div>}
+        </div>
 
-      <section className={showSideBySide ? "min-w-0" : "mt-16"}>
-        <h2 className="text-3xl font-bold">
-          文章內容
-        </h2>
+        <section className={showSideBySide ? "min-w-0" : "mt-16"}>
+          <h2 className="text-3xl font-bold">
+            文章內容
+          </h2>
 
-        {article.sections ? <div className="mx-auto max-w-2xl">
-          {article.sections.map((section) => <div key={section.image} className="mb-12">
-            <ArticleBody text={section.text} />
-            <a href={`/images/life/${article.slug}/${section.image}`} target="_blank" rel="noopener noreferrer" aria-label={`查看原圖：${section.alt}`} className="mt-8 block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700">
-              <Image src={`/images/life/${article.slug}/${section.image}`} alt={section.alt} width={article.slug === "chiangmai-cost-of-living-real-budget" ? 1672 : 1122} height={article.slug === "chiangmai-cost-of-living-real-budget" ? 941 : 1402} sizes="(max-width: 768px) 100vw, 672px" className="h-auto w-full rounded-2xl" />
-            </a>
-          </div>)}
-        </div> : <ArticleBody text={article.description} />}
-      </section>
+          {article.sections ? <div className="mx-auto max-w-2xl">
+            {article.sections.map((section) => <div key={section.image} className="mb-12">
+              <ArticleBody text={section.text} />
+              <a href={`/images/life/${article.slug}/${section.image}`} target="_blank" rel="noopener noreferrer" aria-label={`查看原圖：${section.alt}`} className="mt-8 block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700">
+                <Image src={`/images/life/${article.slug}/${section.image}`} alt={section.alt} width={article.slug === "chiangmai-cost-of-living-real-budget" ? 1672 : 1122} height={article.slug === "chiangmai-cost-of-living-real-budget" ? 941 : 1402} sizes="(max-width: 768px) 100vw, 672px" className="h-auto w-full rounded-2xl" />
+              </a>
+            </div>)}
+          </div> : <ArticleBody text={article.description} />}
+        </section>
       </div>
 
-      {article.source && article.gallery.length > 0 && (
+      {article.source && article.gallery.length > 0 && !galleryBelowCover && (
         <section className="mx-auto mt-12">
           <h2 className="mb-6 text-2xl font-bold">原貼文圖集</h2>
           <div className="grid items-start gap-6 md:grid-cols-2">
-            {article.gallery.map((file, index) => {
-              const src = `/images/life/${slug}/${file}`;
-              const alt = `${article.title}，圖 ${index + 2}`;
-              return (
-                <a key={file} href={src} target="_blank" rel="noopener noreferrer" className="block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700">
-                  <Image src={src} alt={alt} width={1122} height={1402} sizes="(max-width: 768px) calc(100vw - 48px), 488px" className="h-auto w-full rounded-2xl" />
-                </a>
-              );
-            })}
+            {galleryImages}
           </div>
         </section>
       )}
