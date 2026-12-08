@@ -1,3 +1,4 @@
+import { facebookGuides } from "./facebook-guides";
 import doubleParking from "./thai-double-parking";
 import helmet from "./helmet";
 import flowerOfferings from "./thailand-flower-offerings-guide";
@@ -8,6 +9,7 @@ import chiangmaiChange from "./chiangmai-change";
 import chiangmaiRedTruck from "./chiangmai-red-truck";
 
 export const life = [
+  ...facebookGuides,
   doubleParking,
   flowerOfferings,
   costOfLiving,

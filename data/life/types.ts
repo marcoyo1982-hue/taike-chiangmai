@@ -10,6 +10,9 @@ description: string;
 
   cover: string;
   video?: string;
+  facebookVideo?: string;
+  source?: string;
+  preserveMedia?: boolean;
   gallery: string[];
   sections?: { text: string; image: string; alt: string }[];
 

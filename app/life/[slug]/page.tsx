@@ -54,7 +54,7 @@ export default async function LifeDetailPage({
       /> : <img
   src={`/images/life/${article.slug}/${article.cover}`}
   alt={article.title}
-  className="mt-10 max-h-[500px] w-full rounded-3xl object-cover"
+  className={article.preserveMedia ? "mx-auto mt-10 max-h-[75vh] max-w-full rounded-3xl object-contain" : "mt-10 max-h-[500px] w-full rounded-3xl object-cover"}
 />}
 
       <section className="mt-16">
@@ -73,8 +73,21 @@ export default async function LifeDetailPage({
       </section>
 
       {article.video && (
-        <video controls playsInline preload="metadata" aria-label={article.title} poster={`/images/life/${slug}/${article.cover}`} src={`/images/life/${slug}/${article.video}`} className="mx-auto mt-10 max-h-[80vh] max-w-full rounded-2xl" />
+        <video controls playsInline preload="metadata" aria-label={article.title} poster={`/images/life/${slug}/${article.cover}`} src={`/images/life/${slug}/${article.video}`} className="mx-auto mt-10 block max-h-[80vh] max-w-full rounded-2xl" />
       )}
+      {article.facebookVideo && (
+        <div className="mx-auto mt-10 max-w-[360px]">
+          <iframe
+            title={article.title}
+            src={`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(article.facebookVideo)}&show_text=false`}
+            className="aspect-[9/16] w-full rounded-2xl bg-stone-100"
+            loading="lazy"
+            allowFullScreen
+          />
+          <a href={article.facebookVideo} className="mt-3 inline-block text-emerald-700 underline">在 Facebook 播放影片</a>
+        </div>
+      )}
+      {article.source && <p className="mt-8"><a href={article.source} className="text-emerald-700 underline">Facebook 原文</a></p>}
       <RelatedArticleLinks
         currentSlug={article.slug}
         articles={life.map((item) => ({ slug: item.slug, title: item.title }))}
