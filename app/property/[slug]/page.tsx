@@ -11,7 +11,7 @@ import GoogleMap from "@/components/GoogleMap";
 import PdfDownload from "@/components/PdfDownload";
 import FAQ from "@/components/FAQ";
 import ConsultantCard from "@/components/ConsultantCard";
-import RelatedProperties from "@/components/RelatedProperties";
+import { AuthorLine, RelatedArticles } from "@/components/ArticleMeta";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 type Props = {
@@ -85,6 +85,8 @@ export default async function PropertyDetailPage({
         {property.subtitle}
       </p>
 
+      <AuthorLine date={property.date} />
+
       <img
         src={`/properties/${property.slug}/cover.jpg`}
         alt={property.name}
@@ -139,10 +141,7 @@ export default async function PropertyDetailPage({
         faqs={property.faqs}
       />
 
-      <RelatedProperties
-        currentSlug={property.slug}
-        properties={properties}
-      />
+      <RelatedArticles category="房產" currentHref={`/property/${property.slug}`} />
 
     </main>
   );
