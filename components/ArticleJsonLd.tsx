@@ -117,3 +117,52 @@ export function BrandJsonLd() {
     />
   );
 }
+
+export function HomeJsonLd() {
+  const organization = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "台客在清邁",
+    url: BASE,
+    logo: `${BASE}/images/hero/hero-v1.jpg`,
+    description:
+      "台客在清邁由台客 Marco 經營，在清邁生活 8 年，分享清邁房產、美食、旅遊與在地生活，並提供清邁房產諮詢。LINE ID：angra308。",
+    founder: {
+      "@type": "Person",
+      name: "台客 Marco",
+      url: `${BASE}/about`,
+      description: "在清邁生活 8 年的台灣房產顧問，曾受 TVBS《全球 Focus》與工商時報專訪。",
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      url: "https://line.me/ti/p/~angra308",
+    },
+    sameAs: [
+      "https://www.facebook.com/Taiwanesinchiangmai",
+      "https://www.instagram.com/taiwanese_in_chiangmai/",
+      "https://www.threads.com/@taiwanese_in_chiangmai",
+    ],
+  };
+  const website = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "台客在清邁",
+    url: BASE,
+    inLanguage: "zh-Hant",
+    publisher: { "@type": "Organization", name: "台客在清邁", url: BASE },
+    author: { "@type": "Person", name: "台客 Marco", url: `${BASE}/about` },
+  };
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }}
+      />
+    </>
+  );
+}
