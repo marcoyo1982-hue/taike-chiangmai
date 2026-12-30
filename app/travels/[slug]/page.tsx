@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/og-images";
 import Image from "next/image";
 import ArticleBody from "@/components/ArticleBody";
 import { notFound } from "next/navigation";
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!travel) return {};
   return { title: `${travel.name}｜台客在清邁`, description: travel.subtitle,
     alternates: { canonical: `/travels/${slug}` },
-    openGraph: { title: travel.name, description: travel.subtitle, type: "article", url: `/travels/${slug}`, images: [(travel.cover.startsWith("/") ? travel.cover : `/travels/${slug}/${travel.cover}`)] },
+    openGraph: { title: travel.name, description: travel.subtitle, type: "article", url: `/travels/${slug}`, images: [ogImage(slug, travel.cover.startsWith("/") ? travel.cover : `/travels/${slug}/${travel.cover}`)] },
   };
 }
 export default async function TravelDetailPage({

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { foods } from "@/data/foods";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "清邁美食｜台客在清邁", description: "台客分享清邁在地美食、咖啡館與店家資訊。", alternates: { canonical: "/food" }, openGraph: { title: "清邁美食｜台客在清邁", description: "探索清邁在地美食與咖啡館。", images: ["/images/hero/hero-v1.jpg"] } };
+export const metadata: Metadata = { title: "清邁美食｜台客在清邁", description: "台客在清邁實訪的美食清單：19 泰銖小火鍋、10 泰銖現打果汁、長康路清真早餐、平價牛排與適合久坐工作的咖啡廳，附地址、價格與營業時間。", alternates: { canonical: "/food" }, openGraph: { title: "清邁美食｜台客在清邁", description: "台客在清邁實訪的美食清單：19 泰銖小火鍋、10 泰銖現打果汁、長康路清真早餐、平價牛排與適合久坐工作的咖啡廳，附地址、價格與營業時間。", images: ["/og/mooyim-jimjum-hotpot"] } };
 
 export default function FoodPage() {
   const featuredFoods = foods.slice(0, 4);

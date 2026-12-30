@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { travels } from "@/data/travels";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "清邁旅遊｜台客在清邁", description: "清邁景點、市集、在地體驗與旅行準備資訊。", alternates: { canonical: "/travels" }, openGraph: { title: "清邁旅遊｜台客在清邁", description: "探索清邁景點、市集與在地體驗。", images: ["/images/hero/hero-v1.jpg"] } };
+export const metadata: Metadata = { title: "清邁旅遊｜台客在清邁", description: "清邁旅遊攻略：塔佩門與柴迪隆寺歷史、週日夜市與市集時間、行李寄放地點價格、天燈節規定、機場交通與住宿區域選擇，台客在清邁第一手整理。", alternates: { canonical: "/travels" }, openGraph: { title: "清邁旅遊｜台客在清邁", description: "清邁旅遊攻略：塔佩門與柴迪隆寺歷史、週日夜市與市集時間、行李寄放地點價格、天燈節規定、機場交通與住宿區域選擇，台客在清邁第一手整理。", images: ["/og/wat-chedi-luang-broken-stupa"] } };
 
 export default function TravelsPage() {
   return (

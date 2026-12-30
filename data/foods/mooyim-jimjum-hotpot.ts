@@ -5,7 +5,7 @@ const food: Food = {
   name: "清邁19泰銖小火鍋在哪裡？Mooyim JimJum Hotpot",
   category: "泰式小火鍋",
   subtitle: "清邁深夜19泰銖一盤的泰式小火鍋，地址、價格、沾醬一次看懂。",
-  summary: "Mooyim JimJum Hotpot 在 Chang Phueak 的 Taewan 路上，每日 17:00–03:00，肉類食材多為19泰銖一盤。",
+  summary: "清邁 19 泰銖小火鍋 Mooyim JimJum Hotpot 在 Chang Phueak 的 Taewan 路上，每日 17:00–03:00 營業，肉類食材多為 19 泰銖一盤、蝦魚 29 泰銖，附地址電話與沾醬吃法。",
   description: `清邁19泰銖小火鍋在哪裡？答案是 Mooyim JimJum Hotpot，地址 5, 2 Taewan Rd, Chang Phueak, Mueang Chiang Mai 50300，電話 +66 81 716 6971，每日 17:00–03:00 營業，是清邁人深夜吃宵夜的熱門選擇。台客在清邁整理價格與吃法給你，更新日期 2026-12-30。
 
 ## 19泰銖到底吃得到什麼？

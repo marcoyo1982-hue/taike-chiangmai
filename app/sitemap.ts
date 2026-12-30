@@ -4,7 +4,7 @@ import { articleCatalog } from "@/data/article-catalog";
 const BASE = "https://taike-chiangmai.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = ["", "/articles", "/food", "/travels", "/life", "/property", "/about"].map(
+  const staticPages = ["", "/articles", "/food", "/travels", "/life", "/property", "/about", "/stories"].map(
     (path) => ({
       url: `${BASE}${path}`,
       changeFrequency: "weekly" as const,

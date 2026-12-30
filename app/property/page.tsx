@@ -41,7 +41,7 @@ export default function PropertyPage() {
           >
             <div className="relative overflow-hidden">
               <img
-                src={`/properties/${property.slug}/cover.jpg`}
+                src={property.cover.startsWith("/") ? property.cover : `/properties/${property.slug}/cover.jpg`}
                 alt={property.name}
                 className="h-56 w-full object-cover transition duration-500 group-hover:scale-105"
               />

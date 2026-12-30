@@ -14,6 +14,7 @@ import LineCTA from "@/components/LineCTA";
 import { AuthorLine, RelatedArticles } from "@/components/ArticleMeta";
 import { site } from "@/data/site";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
+import { ogImage } from "@/lib/og-images";
 type Props = {
   params: Promise<{
     slug: string;
@@ -49,7 +50,7 @@ export async function generateMetadata({
       title: `${food.name}｜台客在清邁`,
       description: food.summary,
       images: [
-        (food.cover.startsWith("/") ? food.cover : `/images/foods/${food.slug}/${food.cover}`),
+        ogImage(slug, food.cover.startsWith("/") ? food.cover : `/images/foods/${food.slug}/${food.cover}`),
       ],
     },
   };

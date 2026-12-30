@@ -13,6 +13,7 @@ import FAQ from "@/components/FAQ";
 import ConsultantCard from "@/components/ConsultantCard";
 import { AuthorLine, RelatedArticles } from "@/components/ArticleMeta";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
+import { ogImage } from "@/lib/og-images";
 
 
 type FaqItem = { question: string; answer: string };
@@ -100,7 +101,7 @@ export async function generateMetadata({
       title: `${property.name}｜台客在清邁`,
       description: property.summary,
       images: [
-        `/properties/${property.slug}/cover.jpg`,
+        ogImage(slug, property.cover.startsWith("/") ? property.cover : `/properties/${property.slug}/cover.jpg`),
       ],
     },
   };
@@ -120,13 +121,14 @@ export default async function PropertyDetailPage({
     notFound();
   }
 
+  const coverPath = property.cover.startsWith("/") ? property.cover : `/properties/${property.slug}/cover.jpg`;
   const { body: descriptionBody, faqs: inlineFaqs } =
     splitDescriptionFaq(property.description);
   const mergedFaqs = mergeFaqs(inlineFaqs, property.faqs ?? []);
 
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
-      <ArticleJsonLd title={property.name} description={property.summary} image={`/properties/${property.slug}/cover.jpg`} date={property.date} url={`/property/${property.slug}`} body={descriptionBody} faqs={mergedFaqs} />
+      <ArticleJsonLd title={property.name} description={property.summary} image={coverPath} date={property.date} url={`/property/${property.slug}`} body={descriptionBody} faqs={mergedFaqs} />
 
       <Breadcrumb title={property.name} />
 
@@ -143,7 +145,7 @@ export default async function PropertyDetailPage({
       <AuthorLine date={property.date} />
 
       <img
-        src={`/properties/${property.slug}/cover.jpg`}
+        src={coverPath}
         alt={property.name}
         className="mt-10 h-auto max-h-[520px] w-full rounded-3xl object-cover"
       />
@@ -155,19 +157,15 @@ export default async function PropertyDetailPage({
         {descriptionBody}
       </p>
 
-      <Gallery
-  folder="properties"
-  slug={property.slug}
-  images={property.gallery}
-/>
+      {property.gallery.length > 0 && (
+        <Gallery folder="properties" slug={property.slug} images={property.gallery} />
+      )}
 
 
 
-      <PropertyVideo
-  slug={property.slug}
-  videos={property.videos}
-  videoTitles={property.videoTitles}
-/>
+      {property.videos.length > 0 && (
+        <PropertyVideo slug={property.slug} videos={property.videos} videoTitles={property.videoTitles} />
+      )}
 
       {property.landmarks.length > 0 && <PropertyInfo
         section="location"

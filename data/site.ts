@@ -1,9 +1,9 @@
 export const site = {
   lineCommunity:
-    "https://line.me/ti/g2/1wz1YCPodR-QaNfAgJmnG9AcN33FRB76XAJ1vQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+    "https://taike-chiangmai.com/line",
 
   personalLine:
-    "https://line.me/ti/p/UtUmO_cFn9",
+    "https://line.me/ti/p/~angra308",
 
   facebook:
     "https://www.facebook.com/Taiwanesinchiangmai/?locale=zh_TW",

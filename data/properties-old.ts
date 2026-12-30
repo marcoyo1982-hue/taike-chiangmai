@@ -47,7 +47,7 @@ export const properties = [
     pdf: "/properties/the-next-jedyod-4/brochure.pdf",
 
     line:
-      "https://line.me/ti/g2/1wz1YCPodR-QaNfAgJmnG9AcN33FRB76XAJ1vQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+      "https://taike-chiangmai.com/line",
 
     gallery: [
       "/properties/the-next-jedyod-4/gallery/01.jpg",

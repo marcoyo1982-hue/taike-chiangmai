@@ -26,10 +26,10 @@ description: "Astra Infinite 是 Ornsirin 在清邁長康（Chang Klan）生活�
   embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3777.5026358822847!2d98.99425467415894!3d18.775740361332065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da31b043987d53%3A0xc0650bc06ad51789!2sThe%20Astra%20Infinite!5e0!3m2!1szh-TW!2sth!4v1784886663030!5m2!1szh-TW!2sth",
 
     personalLine:
-    "https://line.me/ti/p/UtUmO_cFn9",
+    "https://line.me/ti/p/~angra308",
 
   lineCommunity:
-    "https://line.me/ti/g2/1wz1YCPodR-QaNfAgJmnG9AcN33FRB76XAJ1vQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+    "https://taike-chiangmai.com/line",
 
   pdf: "/pdf/astra-infinite.pdf",
 

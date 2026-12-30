@@ -12,6 +12,7 @@
 - [旅遊分類](https://taike-chiangmai.com/travels)
 - [生活分類](https://taike-chiangmai.com/life)
 - [房產分類](https://taike-chiangmai.com/property)
+- [清邁怪談](https://taike-chiangmai.com/stories)：台客在清邁原創怪談漫畫，每一個怪談都有自己的規則
 
 ## 美食文章
 - [清邁哪裡還有 10 泰銖現打果汁？長康路紅姨天使果汁賣了 23 年沒漲價](https://taike-chiangmai.com/food/10-baht-fruit-shake)：台客在清邁實訪：長康路紅姨天使果汁（ป้าแดง น้ำปั่นนางฟ้า）現切現打水果冰沙一杯只要 10 泰銖，平常一天賣 300～400 杯。
@@ -57,6 +58,8 @@
 - [泰國拜拜供花怎麼選？拜佛、觀音、象神、四面神和拉胡神各準備什麼？](https://taike-chiangmai.com/life/thailand-flower-offerings-guide)：泰國供花依神明而異：佛祖蓮花茉莉、觀音白蓮粉紅蓮、象神與四面神萬壽菊、拉胡神八樣黑色供品、拉克希米粉紅蓮花。台客在清邁整理供奉習俗、蘭納供花筒 Suai Dok 與 Ton Lam
 
 ## 房產文章
+- [Astra Wellnest Mahidol 愛詩家・峰景值得買嗎？位置、房型、付款方式與適合誰](https://taike-chiangmai.com/property/astra-wellnest-mahidol)：Ornsirin 在 Mahidol 路的 17 層 573 戶公寓，Studio 30 平方公尺起至兩房 58.5 平方公尺，外國人配額約 49%，訂金 5 萬泰銖起、簽約 30%、封頂 20%、交屋 50%，預計 2029 年第四季交屋，最新價格加 LINE angra308 確認。
+- [Arise Business Park 值得買嗎？Central Festival 旁、202 萬泰銖起的房型與適合誰](https://taike-chiangmai.com/property/arise-business-park)：Ornsirin 在 Central Festival／CBP 商圈的公寓，Studio 26–30 平方公尺、一房 33 平方公尺、兩房 43 平方公尺，202 萬泰銖起，最新可售戶型加 LINE angra308 確認。
 - [清邁 Astra Infinite 值得買嗎？長康位置、房型、價格與適合誰](https://taike-chiangmai.com/property/astra-infinite)：Astra Infinite 是清邁長康（Chang Klan）生活圈的精品公寓，鄰近夜市、Ping River 與古城，適合想住市中心、重視生活機能成熟度的自住與長住買方。
 - [清邁 One Plus Jedyod 7 值得買嗎？Jedyod 位置、現房房型、價格與適合誰](https://taike-chiangmai.com/property/one-plus-jedyod-7)：One Plus Jedyod 7 是 Karnkanok 在清邁 Jedyod 生活圈推出的 4 層、79 戶低密度現房公寓，步行約 8 分鐘到 MAYA，適合重視寧曼與清邁大學
 - [清邁 Ping Live Condo 值得買嗎？清邁大學生活圈、房型、價格與適合誰](https://taike-chiangmai.com/property/ping-live-condo)：Ping Live Condo 是清邁大學生活圈的 8 層、78 戶精品公寓，鄰近 Nimman 與 MAYA，適合學生、數位遊牧族、外國長住族群與在地上班族自住。

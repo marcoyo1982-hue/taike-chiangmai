@@ -3,7 +3,7 @@ import ArticleDirectory from "@/components/ArticleDirectory";
 import { articleCatalog } from "@/data/article-catalog";
 
 export const metadata: Metadata = {
-  title: "文章總覽｜台客在清邁", description: "搜尋清邁房產、美食、旅遊與在地生活文章。",
+  title: "文章總覽｜台客在清邁", description: "台客在清邁全部文章總覽：清邁房產怎麼買、建案分析、19 泰銖小火鍋等美食、塔佩門與天燈節等旅遊攻略，以及長住生活指南，可搜尋關鍵字快速找到。",
   alternates: { canonical: "/articles" },
 };
 
@@ -12,7 +12,7 @@ export default function ArticlesPage() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: "文章總覽｜台客在清邁",
-    description: "搜尋清邁房產、美食、旅遊與在地生活文章。",
+    description: "台客在清邁全部文章總覽：清邁房產怎麼買、建案分析、19 泰銖小火鍋等美食、塔佩門與天燈節等旅遊攻略，以及長住生活指南，可搜尋關鍵字快速找到。",
     url: "https://taike-chiangmai.com/articles",
     inLanguage: "zh-Hant",
     author: { "@type": "Person", name: "台客 Marco", url: "https://taike-chiangmai.com/about" },

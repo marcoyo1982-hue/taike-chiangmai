@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { life as articles } from "@/data/life";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "清邁在地生活｜台客在清邁", description: "台灣人在清邁的生活觀察、交通文化與日常經驗。", alternates: { canonical: "/life" }, openGraph: { title: "清邁在地生活｜台客在清邁", description: "閱讀台客在清邁的日常生活觀察。", images: ["/images/hero/hero-v1.jpg"] } };
+export const metadata: Metadata = { title: "清邁在地生活｜台客在清邁", description: "台灣人在清邁長住的生活指南：一個月生活費、雙條車搭法與價格、早餐吃什麼、安全帽罰則、泰式點餐調味，以及台灣人清邁買房完整指南。", alternates: { canonical: "/life" }, openGraph: { title: "清邁在地生活｜台客在清邁", description: "台灣人在清邁長住的生活指南：一個月生活費、雙條車搭法與價格、早餐吃什麼、安全帽罰則、泰式點餐調味，以及台灣人清邁買房完整指南。", images: ["/og/chiang-mai-property-guide"] } };
 
 export default function LifePage() {
   return (

@@ -8,6 +8,14 @@ export default function Footer() {
 
         <p className="text-gray-500">歡迎追蹤我的社群平台</p>
 
+        <p className="font-medium text-gray-700">
+          LINE ID：
+          <a href={site.personalLine} target="_blank" rel="noopener noreferrer" className="text-emerald-600">
+            angra308
+          </a>
+          （清邁房產諮詢・賞屋預約）
+        </p>
+
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 font-medium text-emerald-600">
           <a href={site.facebook} target="_blank" rel="noopener noreferrer">
             Facebook
@@ -20,6 +28,9 @@ export default function Footer() {
           </a>
           <a href={site.lineCommunity} target="_blank" rel="noopener noreferrer">
             LINE 社群
+          </a>
+          <a href={site.personalLine} target="_blank" rel="noopener noreferrer">
+            LINE 加好友
           </a>
         </div>
       </div>

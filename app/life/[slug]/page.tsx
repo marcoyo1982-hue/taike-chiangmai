@@ -8,6 +8,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import ArticleBody from "@/components/ArticleBody";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 import Image from "next/image";
+import { ogImage } from "@/lib/og-images";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${article.title}｜台客在清邁`, description: article.summary,
     alternates: { canonical: `/life/${slug}` },
-    openGraph: { title: article.title, description: article.summary, type: "article", url: `/life/${slug}`, images: [(article.cover.startsWith("/") ? article.cover : `/images/life/${slug}/${article.cover}`)] },
+    openGraph: { title: article.title, description: article.summary, type: "article", url: `/life/${slug}`, images: [ogImage(slug, article.cover.startsWith("/") ? article.cover : `/images/life/${slug}/${article.cover}`)] },
   };
 }
 

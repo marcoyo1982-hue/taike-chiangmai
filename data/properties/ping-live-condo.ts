@@ -27,10 +27,10 @@ category: "清邁房產",
   embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3776.714035706303!2d98.95592937415985!3d18.810893260243613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3bfcef991c37%3A0x40fae05b979f9f03!2sPing%20live%20condo!5e0!3m2!1szh-TW!2sth!4v1784884671085!5m2!1szh-TW!2sth",
 
     personalLine:
-    "https://line.me/ti/p/UtUmO_cFn9",
+    "https://line.me/ti/p/~angra308",
 
   lineCommunity:
-    "https://line.me/ti/g2/1wz1YCPodR-QaNfAgJmnG9AcN33FRB76XAJ1vQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+    "https://taike-chiangmai.com/line",
 
   pdf: "/pdf/ping-live-condo.pdf",
 

@@ -62,8 +62,8 @@ A：一房訂金 10 萬泰銖、兩房訂金 20 萬泰銖，訂金後 7 天內�
   videoTitles: ["一房樣品屋", "兩房一衛樣品屋", "兩房兩衛樣品屋"],
   map: "https://maps.app.goo.gl/DNBfXC4E4WSPd6L27",
   embed: "https://www.google.com/maps?q=One+Plus+Jedyod+7,+Chiang+Mai&output=embed",
-  personalLine: "https://line.me/ti/p/UtUmO_cFn9",
-  lineCommunity: "https://line.me/ti/g2/1wz1YCPodR-QaNfAgJmnG9AcN33FRB76XAJ1vQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+  personalLine: "https://line.me/ti/p/~angra308",
+  lineCommunity: "https://taike-chiangmai.com/line",
   pdf: "/pdf/one-plus-jedyod-7-brochure.pdf",
   pdfs: [
     { label: "下載電子樓書", path: "/pdf/one-plus-jedyod-7-brochure.pdf" },

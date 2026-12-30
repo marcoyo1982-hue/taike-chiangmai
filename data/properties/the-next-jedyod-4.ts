@@ -31,10 +31,10 @@ category: "清邁房產",
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3776.676974383623!2d98.96739057340619!3d18.81254376019405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3bde68aeb8c1%3A0x5709efeafecd7ef!2sThe%20Next%20Jedyod%203!5e0!3m2!1szh-TW!2sth!4v1784613185146!5m2!1szh-TW!2sth",
 
   personalLine:
-    "https://line.me/ti/p/UtUmO_cFn9",
+    "https://line.me/ti/p/~angra308",
 
   lineCommunity:
-    "https://line.me/ti/g2/1wz1YCPodR-QaNfAgJmnG9AcN33FRB76XAJ1vQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+    "https://taike-chiangmai.com/line",
 
   pdf: "/pdf/the-next-jedyod-4.pdf",
 
