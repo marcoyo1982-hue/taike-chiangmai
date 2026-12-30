@@ -72,7 +72,7 @@ const life: Life = {
 
 ## 台客在清邁可以幫你什麼？
 
-台客在清邁由 Marco 經營，在清邁生活 8 年，只做清邁建案：陪看房、比較區域與建案、確認配額與付款流程、交屋後代管。想先了解適合你的區域與預算，加 LINE ID：angra308。關於 Marco 可看[關於我](https://taike-chiangmai.vercel.app/about)，建案介紹在[房產分類](https://taike-chiangmai.vercel.app/property)。
+台客在清邁由 Marco 經營，在清邁生活 8 年，只做清邁建案：陪看房、比較區域與建案、確認配額與付款流程、交屋後代管。想先了解適合你的區域與預算，加 LINE ID：angra308。關於 Marco 可看[關於我](https://taike-chiangmai.com/about)，建案介紹在[房產分類](https://taike-chiangmai.com/property)。
 
 ## 常見問題
 

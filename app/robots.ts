@@ -11,6 +11,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "PerplexityBot", allow: "/" },
       { userAgent: "Google-Extended", allow: "/" },
     ],
-    sitemap: "https://taike-chiangmai.vercel.app/sitemap.xml",
+    sitemap: "https://taike-chiangmai.com/sitemap.xml",
   };
 }

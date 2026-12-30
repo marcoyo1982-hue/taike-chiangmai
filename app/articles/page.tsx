@@ -13,10 +13,10 @@ export default function ArticlesPage() {
     "@type": "CollectionPage",
     name: "文章總覽｜台客在清邁",
     description: "搜尋清邁房產、美食、旅遊與在地生活文章。",
-    url: "https://taike-chiangmai.vercel.app/articles",
+    url: "https://taike-chiangmai.com/articles",
     inLanguage: "zh-Hant",
-    author: { "@type": "Person", name: "台客 Marco", url: "https://taike-chiangmai.vercel.app/about" },
-    publisher: { "@type": "Organization", name: "台客在清邁", url: "https://taike-chiangmai.vercel.app" },
+    author: { "@type": "Person", name: "台客 Marco", url: "https://taike-chiangmai.com/about" },
+    publisher: { "@type": "Organization", name: "台客在清邁", url: "https://taike-chiangmai.com" },
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: articleCatalog.length,
@@ -24,7 +24,7 @@ export default function ArticlesPage() {
         "@type": "ListItem",
         position: index + 1,
         name: item.title,
-        url: `https://taike-chiangmai.vercel.app${item.href}`,
+        url: `https://taike-chiangmai.com${item.href}`,
       })),
     },
   };

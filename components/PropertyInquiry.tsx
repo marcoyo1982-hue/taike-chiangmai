@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 export default function PropertyInquiry({ name, slug, line }: { name: string; slug: string; line: string }) {
-  const message = `台客你好，我想了解 ${name}。\nhttps://taike-chiangmai.vercel.app/property/${slug}\n我的預算：\n預計用途（自住／長住／其他）：\n預計來清邁的時間：`;
+  const message = `台客你好，我想了解 ${name}。\nhttps://taike-chiangmai.com/property/${slug}\n我的預算：\n預計用途（自住／長住／其他）：\n預計來清邁的時間：`;
   const [status, setStatus] = useState("");
   async function copy() {
     try { await navigator.clipboard.writeText(message); setStatus("已複製，開啟 LINE 後貼上即可。"); }

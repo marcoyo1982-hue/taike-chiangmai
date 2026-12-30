@@ -1,4 +1,4 @@
-const BASE = "https://taike-chiangmai.vercel.app";
+const BASE = "https://taike-chiangmai.com";
 
 function parseFaq(body?: string): { question: string; answer: string }[] {
   if (!body) return [];
