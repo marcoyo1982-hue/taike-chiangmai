@@ -12,7 +12,7 @@ const property: Property = {
   cover: "/images/covers/astra-wellnest-mahidol.svg",
   date: "2026-12-30",
   category: "清邁房產",
-  videos: ["video1.mp4", "video2.mp4", "video3.mp4"],
+  videos: ["/video/astra-wellnest-mahidol/video1.mp4", "/video/astra-wellnest-mahidol/video2.mp4", "/video/astra-wellnest-mahidol/video3.mp4"],
   videoTitles: ["樣品間實拍｜Studio 30–30.5㎡", "樣品間實拍｜一房 34.25–34.75㎡", "樣品間實拍｜兩房 57.75–58.5㎡"],
   map: "",
   embed: "",

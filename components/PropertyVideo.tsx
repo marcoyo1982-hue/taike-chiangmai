@@ -34,11 +34,11 @@ export default function PropertyVideo({
               controls
               playsInline
               preload="none"
-              poster={`/properties/${slug}/cover.jpg`}
+              poster={video.startsWith("/") ? `/video/${slug}/cover.jpg` : `/properties/${slug}/cover.jpg`}
               className="w-full h-auto"
             >
               <source
-                src={`/properties/${slug}/${video}`}
+                src={video.startsWith("/") ? video : `/properties/${slug}/${video}`}
                 type="video/mp4"
               />
               您的瀏覽器不支援影片播放。

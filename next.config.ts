@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
-    "/properties/**": ["./data/video-base64/**"],
+    "/video/**": ["./data/video-base64/**"],
   },
   images: {
     dangerouslyAllowSVG: true,
