@@ -14,50 +14,50 @@
 - [房產分類](https://taike-chiangmai.vercel.app/property)
 
 ## 美食文章
-- [10 泰銖天使紅姨果汁 一杯 10 泰銖，喝到的不只是水果冰沙，也是紅姨 23 年來的堅持。](https://taike-chiangmai.vercel.app/food/10-baht-fruit-shake)
-- [Caramellow Cafe 一間被花園綠意包圍、適合喝咖啡、工作與放鬆待上一下午的清邁咖啡廳。](https://taike-chiangmai.vercel.app/food/caramellow-cafe)
-- [Ha Roti SAPA COFFEE 786 沒開時，台客會直接來報到的清真早餐店。](https://taike-chiangmai.vercel.app/food/ha-roti)
-- [清邁19泰銖小火鍋在哪裡？Mooyim JimJum Hotpot Mooyim JimJum Hotpot 在 Cha](https://taike-chiangmai.vercel.app/food/mooyim-jimjum-hotpot)
-- [PhungTo Steak（พุงโตสเต็ก สาขา 1 หนองหอย） Google 評價不一定最高，但到了用](https://taike-chiangmai.vercel.app/food/phungto-steak)
-- [Sapa Coffee 786 Coffee 藏在清邁巷弄裡的高人氣咖啡店，不只咖啡有水準，甜點和空間也讓人願意待上一整](https://taike-chiangmai.vercel.app/food/sapa-coffee-786)
-- [SATO Coffee 一杯柳橙美式、一份煙燻鮭魚早午餐，舒服的空間讓人不知不覺待上一整個上午。](https://taike-chiangmai.vercel.app/food/sato-coffee)
-- [Tai Thun Baan 老宅改建的泰式早餐店，保留最純粹的清邁生活感，一頓早餐就能感受到這座城市慢下來的節奏。](https://taike-chiangmai.vercel.app/food/tai-thun-baan)
+- [清邁哪裡還有 10 泰銖現打果汁？長康路紅姨天使果汁賣了 23 年沒漲價](https://taike-chiangmai.vercel.app/food/10-baht-fruit-shake)：台客在清邁實訪：長康路紅姨天使果汁（ป้าแดง น้ำปั่นนางฟ้า）現切現打水果冰沙一杯只要 10 泰銖，平常一天賣 300～400 杯。
+- [清邁哪間咖啡廳適合久坐工作？Caramellow Cafe 花園座位待一下午](https://taike-chiangmai.vercel.app/food/caramellow-cafe)：台客在清邁推薦：Caramellow Cafe 位於 223 Mahidol Road，被花園綠意包圍，有咖啡、甜點與餐點，停車方便，適合數位遊牧待一整個下午。
+- [清邁長康路清真早餐吃哪間？Ha Roti 是台客的日常備案](https://taike-chiangmai.vercel.app/food/ha-roti)：台客在清邁的日常早餐備案：Ha Roti 位於長康路、SAPA COFFEE 786 旁邊，清真餐廳，必點無糖拿鐵、鐵鍋雙蛋、咖哩薄餅與法式吐司。
+- [清邁19泰銖小火鍋在哪裡？Mooyim JimJum Hotpot](https://taike-chiangmai.vercel.app/food/mooyim-jimjum-hotpot)：Mooyim JimJum Hotpot 在 Chang Phueak 的 Taewan 路上，每日 17:00–03:00，肉類食材多為19泰銖一盤。
+- [清邁平價牛排吃哪間？PhungTo Steak 在地人回訪的巷弄小店](https://taike-chiangmai.vercel.app/food/phungto-steak)：台客在清邁推薦：PhungTo Steak（พุงโตสเต็ก สาขา 1 หนองหอย）Google 評價不一定最高，但用餐時間幾乎坐滿泰國人，牛排、豬排、雞排、Pizza
+- [清邁穆斯林早餐吃哪間？Sapa Coffee 786 台客吃了上百次](https://taike-chiangmai.vercel.app/food/sapa-coffee-786)：台客在清邁吃了上百次的早餐店：Sapa Coffee 786 位於長康路 283 號，必點鐵鍋蛋、法式吐司、雞肉粥加蛋與無糖拿鐵。
+- [清邁古城早午餐咖啡廳推薦哪間？SATO Coffee 柳橙美式與煙燻鮭魚](https://taike-chiangmai.vercel.app/food/sato-coffee)：台客在清邁推薦：SATO Coffee 位於古城 Prapokklao Road，必試美式柳橙咖啡與 Jasmine Smoke Salmon 煙燻鮭魚早午餐，適合慢慢待一整個上午
+- [清邁老宅早餐店推薦哪間？Tai Thun Baan ใต้ถุนบ้าน 低頭吃早餐](https://taike-chiangmai.vercel.app/food/tai-thun-baan)：台客在清邁推薦：Tai Thun Baan（ใต้ถุนบ้าน）把老宅一樓改成早餐店，必點豬肉粥加蛋、平底鍋煎蛋、蒸吐司香蘭咖椰醬與美式柳橙咖啡，身高高的人記得低頭。
 
 ## 旅遊文章
-- [第一次到清邁，下飛機搭 Grab 還是機場計程車？ 出關先看車資、行李和上車點，三件事就能決定怎麼到飯店。](https://taike-chiangmai.vercel.app/travels/chiang-mai-airport-transfer)
-- [🌿 清邁最舒服的季節，可能不是你以為的冬天！ 十月下旬到十一月初，雨季準備退場，山林與稻田仍有不同於冬天的風景。台客分享](https://taike-chiangmai.vercel.app/travels/chiang-mai-best-season)
-- [清邁行李寄放哪裡最方便？飯店、Bounce、機場三種選擇 中午退房、晚上才搭飛機？清邁行李寄放地點、價格與時間一次整理。](https://taike-chiangmai.vercel.app/travels/chiang-mai-luggage-storage)
-- [清邁市集大全｜2026 最新版 把目前確認過、值得逛的清邁市集一次整理給你。](https://taike-chiangmai.vercel.app/travels/chiang-mai-markets-2026)
-- [清邁跨年可以放天燈嗎？2026跨年禁放規定一次看懂 清邁府重申跨年期間禁止施放天燈，買票參加活動前先確認。](https://taike-chiangmai.vercel.app/travels/chiang-mai-new-year-lantern-ban)
-- [🇹🇭 清邁這 4 個熱門景點，為什麼台客我覺得去過一次就夠了？ 從交通時間、景點特色到歷史文化，台客分享四個重遊意願不高](https://taike-chiangmai.vercel.app/travels/chiang-mai-once-is-enough)
-- [第一次去清邁，住哪區最方便？ 古城、寧曼、長康路，從你晚上想去哪裡挑住宿。](https://taike-chiangmai.vercel.app/travels/chiang-mai-stay-guide)
-- [清邁週日夜市攻略｜不擠、不累、省荷包 避開人潮、吃對時間、殺價有分寸的週日夜市老鳥走法。](https://taike-chiangmai.vercel.app/travels/chiang-mai-sunday-market)
-- [清邁古城電動公車開跑，從塔佩門搭到瓦洛洛市場 11 月 18 日正式上路後的票價、站點和週日停靠調整。](https://taike-chiangmai.vercel.app/travels/chiang-mai-tram)
-- [坤拉拉馬殺雞 長康路上價格親民、適合喜歡重按的泰式按摩店。](https://taike-chiangmai.vercel.app/travels/kunlarat-massage)
-- [塔佩門為什麼在這個位置？清邁東門的名字是搬過來的 現在的塔佩門原名 Chiang Rueak Gate，真正的塔佩門在更](https://taike-chiangmai.vercel.app/travels/tha-phae-gate-history)
-- [泰國入境新制｜台灣旅客免簽 30 天 2026 年 9 月 15 日起實施；出發前請依實際入境日期確認最新規定。](https://taike-chiangmai.vercel.app/travels/thailand-entry-rules-2026)
-- [柴迪隆寺的佛塔為什麼是斷的？1545年地震震塌了塔頂 原高約80公尺、曾供奉玉佛80多年的大佛塔，塔頂被地震震落後未再重](https://taike-chiangmai.vercel.app/travels/wat-chedi-luang-broken-stupa)
-- [Wat Mae Kaet Noi｜三賽地獄廟 投進 10 泰銖，鬼怪雕像會動起來的清邁重口味隱藏景點。](https://taike-chiangmai.vercel.app/travels/wat-mae-kaet-noi)
-- [2026 清邁天燈節，別跑錯地方！ 看市區展演和參加放燈活動，出門前先認清地點。](https://taike-chiangmai.vercel.app/travels/yi-peng-2026)
+- [清邁機場到市區搭 Grab 還是計程車？固定價 150 泰銖起怎麼選？](https://taike-chiangmai.vercel.app/travels/chiang-mai-airport-transfer)：清邁機場固定價計程車市區常見 150 泰銖起、跳表車另加機場附加費 50 泰銖；先比 Grab 預估車資、行李與上車點再決定。
+- [清邁幾月去最好？十月下旬到十一月初和十二月涼季怎麼選？](https://taike-chiangmai.vercel.app/travels/chiang-mai-best-season)：想要涼爽選十二月到一月，想看翠綠山林與轉金黃的稻田可考慮十月下旬到十一月初，但十月平均降雨仍約 118 毫米、不能把雨傘收起來。
+- [清邁行李寄放哪裡最方便？飯店、Bounce、機場三種選擇](https://taike-chiangmai.vercel.app/travels/chiang-mai-luggage-storage)：中午退房、晚上才搭飛機？清邁行李寄放地點、價格與時間一次整理。
+- [清邁市集有哪些？2026 早市、週末市集與夜市時間怎麼排？](https://taike-chiangmai.vercel.app/travels/chiang-mai-markets-2026)：清邁市集從凌晨 4、5 點的早市到週六 Wua Lai、週日 Tha Phae 步行街都有；這篇整理 26 個市集的時間、地點與適合誰逛，營業時間以各市集最新公告為準。
+- [清邁跨年可以放天燈嗎？2026跨年禁放規定一次看懂](https://taike-chiangmai.vercel.app/travels/chiang-mai-new-year-lantern-ban)：清邁府重申跨年期間禁止施放天燈，買票參加活動前先確認。
+- [清邁哪些熱門景點去過一次就夠？Mon Jam、湄康朋等 4 處重遊考量是什麼？](https://taike-chiangmai.vercel.app/travels/chiang-mai-once-is-enough)：從交通時間、景點特色到歷史文化，台客分享四個重遊意願不高的熱門景點，以及願意一去再去的塔佩門。
+- [第一次去清邁住哪區最方便？古城、寧曼、長康路怎麼選？](https://taike-chiangmai.vercel.app/travels/chiang-mai-stay-guide)：古城適合走寺廟逛老街、寧曼適合咖啡廳與逛街、長康路適合晚上逛夜市；先想晚上吃完飯想散步回去還是願意再叫車。
+- [清邁週日夜市幾點去不擠？塔佩門到帕邢寺動線怎麼走？](https://taike-chiangmai.vercel.app/travels/chiang-mai-sunday-market)：清邁週日夜市在塔佩門至帕邢寺一帶、每週日約 17:00–22:00；16:30～17:00 到場最舒服，從帕邢寺逆著人潮往塔佩門逛。
+- [清邁古城電動公車怎麼搭？20 泰銖單趟、15 站與週日停靠調整是什麼？](https://taike-chiangmai.vercel.app/travels/chiang-mai-tram)：Chiang Mai Tram by Lannatique 2026 年 11 月 18 日正式載客，共 15 站、單趟 20 泰銖、一日票 99 泰銖；週日柴迪隆寺與帕辛寺兩站暫
+- [清邁長康路按摩哪間適合重按？Kunlarat 坤拉拉價格與小費怎麼給？](https://taike-chiangmai.vercel.app/travels/kunlarat-massage)：Kunlarat Massage 在清邁長康路、馬力奧明星豬腳飯隔壁，營業 09:00–23:00，官網現列泰式按摩 1 小時 300 泰銖，師傅力道足、適合重按組。
+- [塔佩門為什麼在這個位置？清邁東門的名字是搬過來的](https://taike-chiangmai.vercel.app/travels/tha-phae-gate-history)：現在的塔佩門原名 Chiang Rueak Gate，真正的塔佩門在更東邊。
+- [台灣人去泰國免簽幾天？2026 年 9 月 15 日起 30 天與 TDAC 怎麼填？](https://taike-chiangmai.vercel.app/travels/thailand-entry-rules-2026)：2026 年 9 月 15 日起台灣護照免簽停留由 60 天縮短為 30 天，看實際入境日期；TDAC 數位入境卡請於抵達前 3 天內在官方網站免費填寫。
+- [柴迪隆寺的佛塔為什麼是斷的？1545年地震震塌了塔頂](https://taike-chiangmai.vercel.app/travels/wat-chedi-luang-broken-stupa)：原高約80公尺、曾供奉玉佛80多年的大佛塔，塔頂被地震震落後未再重建。
+- [清邁三賽地獄廟 Wat Mae Kaet Noi 值得去嗎？10 泰銖投幣與回程交通要注意什麼？](https://taike-chiangmai.vercel.app/travels/wat-mae-kaet-noi)：Wat Mae Kaet Noi 在清邁三賽區、距古城約 40 分鐘車程，投進 10 泰銖鬼怪雕像會動；回程常叫不到車，建議先談來回包車並備好 10 銖硬幣。
+- [2026 清邁天燈節在哪放？11 月 24、25 日核准場地與市區禁放怎麼分？](https://taike-chiangmai.vercel.app/travels/yi-peng-2026)：2026 清邁天燈節市區活動 11 月 23–25 日，夜間放燈只在 11 月 24、25 日 19:00 至隔日 01:00 的核准場地；市區屬禁放區，塔佩門只有展演、不能放燈。
 
 ## 生活文章
-- [｜清邁人的早餐到底吃什麼？ 從泰式粥、泰式油條，到掛在摩托車上的糯米烤肉，走進早市，看看清邁人真正的早餐日常。](https://taike-chiangmai.vercel.app/life/chiang-mai-breakfast)
-- [亞航晚到清邁，宵夜吃什麼？ 古城北側、寧曼和長康路各有熱食選擇，行李多也可以先回飯店。](https://taike-chiangmai.vercel.app/life/chiang-mai-late-night-food)
-- [為什麼平日下午，清邁的 MAYA 和 Central Festival 還是一堆人？ 喝咖啡、工作、辦銀行、吃飯買菜：從](https://taike-chiangmai.vercel.app/life/chiangmai-change)
-- [清邁真的比較便宜？住久了才知道，花錢的方式完全不同！ 清邁生活費不能只看一碗麵或單月房租。從飲食、住房、交通到醫療保險，](https://taike-chiangmai.vercel.app/life/chiangmai-cost-of-living-real-budget)
-- [清邁最強省錢神車攻略！30 泰銖跑遍全市區 🇹🇭 30 泰銖就能跑遍清邁市區，第一次來一定要學會怎麼搭雙條車。](https://taike-chiangmai.vercel.app/life/chiangmai-red-truck)
-- [泰國人為什麼很多都不戴安全帽？ 很多台灣人第一次來泰國都會疑惑，其實背後有你不知道的原因。](https://taike-chiangmai.vercel.app/life/helmet)
-- [🍜 熱湯直接裝塑膠袋？泰國人吃了幾十年，真的安全嗎？ 熱湯、咖哩直接裝進透明塑膠袋，是泰國市場常見的日常。從袋子用途、物](https://taike-chiangmai.vercel.app/life/hot-food-plastic-bags)
-- [住清邁古城，早餐往哪走？東南西北，各收一間 沿著塔佩門、清邁門、松達門和古城北側找早餐，吃完順路逛。](https://taike-chiangmai.vercel.app/life/old-city-breakfast-guide)
-- [台灣人可以在清邁買房嗎？外國人配額與買前確認事項 台灣人可以在清邁買公寓，前提是外國人配額內的單位；買前確認配額、管理費](https://taike-chiangmai.vercel.app/life/taiwanese-buying-property-chiang-mai)
-- [在泰國停車場，別人的車真的可以推嗎？ 逛完百貨發現車被擋住，泰國部分停車場的雙排停車規矩跟台灣很不一樣。](https://taike-chiangmai.vercel.app/life/thai-double-parking)
-- [泰國點「無糖」，怎麼喝起來還是甜的？ 甜煉乳可能本來就加在配方裡。看影片學會用泰文把甜度說清楚。](https://taike-chiangmai.vercel.app/life/thai-no-sugar-drinks)
-- [在泰國吃碗麵，光選麵條就讓我傻眼了！ 七種常見麵條的中泰文對照，下次點餐可以直接拿給老闆看。](https://taike-chiangmai.vercel.app/life/thai-noodle-types)
-- [去泰國吃飯，桌上那幾罐你真的看得懂嗎？ 白色顆粒、棕色液體、透明醋汁怎麼分？看圖也能看影片。](https://taike-chiangmai.vercel.app/life/thai-table-condiments)
-- [泰國拜拜的花不能亂買？拜佛、觀音、象神、拉胡神，供品原來差這麼多！ 拜佛、觀音、象神、四面神與拉胡神，常見供花和供品有哪](https://taike-chiangmai.vercel.app/life/thailand-flower-offerings-guide)
+- [清邁人早餐都吃什麼？泰式粥、泰式油條和糯米烤肉，早市怎麼看？](https://taike-chiangmai.vercel.app/life/chiang-mai-breakfast)：清邁人早餐常見泰式粥（Jok）、泰式油條（Pa Thong Ko）和糯米飯配烤豬肉外帶；台客在清邁帶你從早上六、七點的早市，看懂在地人怎麼吃早餐、怎麼找攤位。
+- [晚班機到清邁宵夜吃什麼？古城北側、寧曼、長康路深夜熱食怎麼選？](https://taike-chiangmai.vercel.app/life/chiang-mai-late-night-food)：晚班機到清邁想吃熱食：古城北側 Sri Poom 路 Jok Sompet 公開頁面標示 24 小時營業，寧曼靠清邁大學、長康路也有公開資料列到凌晨 2 點的店；行李多先回飯店用 
+- [為什麼平日下午清邁 MAYA 和 Central Festival 還這麼多人？大家都不用上班嗎？](https://taike-chiangmai.vercel.app/life/chiangmai-change)：清邁平日下午百貨人多，是因為 MAYA、Central Festival 集中了咖啡廳、銀行、電信、美食街與超市，2–4 月燒山季更是吹冷氣避霾的日常空間；台客在清邁從長住角度說明
+- [在清邁生活一個月要花多少錢？為什麼不能只看一碗麵和房租？](https://taike-chiangmai.vercel.app/life/chiangmai-cost-of-living-real-budget)：清邁生活費沒有單一答案：2026 年公開估算單人節省型約每月 16,000–28,000 泰銖、舒適型約 40,000–60,000 泰銖。台客在清邁說明為什麼要分開算吃、住、交通
+- [清邁雙條車怎麼搭、多少錢？紅色車市區 30 泰銖，六種顏色分別去哪裡？](https://taike-chiangmai.vercel.app/life/chiangmai-red-truck)：清邁紅色雙條車市區共享約一人 30 泰銖、無固定路線；其他顏色往郊區固定路線。台客在清邁整理六色雙條車去向、乘車點與上車前確認價格的方法，實際車資以現場報價為準。
+- [泰國騎機車一定要戴安全帽嗎？為什麼清邁很多人沒戴、罰多少？](https://taike-chiangmai.vercel.app/life/helmet)：泰國法律規定機車駕駛與乘客都要戴安全帽，最高罰金約 2,000 泰銖；清邁仍常見沒戴，多因執法集中在幹道臨檢、小巷短程僥倖。台客在清邁說明背後原因，罰則以官方最新公告為準。
+- [泰國熱湯直接裝塑膠袋安全嗎？耐熱 100°C 就沒問題嗎？](https://taike-chiangmai.vercel.app/life/hot-food-plastic-bags)：清邁市場熱湯、咖哩裝透明塑膠袋很常見，但安全與否取決於袋子是否食品接觸用、適合熱食，以及溫度與接觸時間。台客在清邁整理泰國 TIS 1027-2567 標準、物質遷移與自備容器的做
+- [住清邁古城早餐吃什麼？東南西北四間粥店和早餐店怎麼選？](https://taike-chiangmai.vercel.app/life/old-city-breakfast-guide)：住清邁古城吃早餐，依方向選：東邊塔佩門外 Tai Toon Baan、南邊清邁門粥店、西邊松達門粥店、北邊 Sri Phum 路 Jok Somphet。台客在清邁整理四間店的餐點
+- [台灣人可以在清邁買房嗎？外國人配額與買前確認事項](https://taike-chiangmai.vercel.app/life/taiwanese-buying-property-chiang-mai)：台灣人可以在清邁買公寓，前提是外國人配額內的單位；買前確認配額、管理費與付款方式。
+- [在泰國停車場，別人的車真的可以推嗎？雙排停車為什麼要留 N 檔？](https://taike-chiangmai.vercel.app/life/thai-double-parking)：泰國部分百貨與大型停車場有雙排停車（จอดรถซ้อนคัน）規矩：停外排要留 N 檔、輪胎打直、不拉手煞車，方便裡面的車離開時推開；只適用於停車場允許且安全的區域，公共道路不能這
+- [在泰國點「無糖」為什麼還是甜？泰式奶茶甜煉乳和「正常甜 50%」怎麼分？](https://taike-chiangmai.vercel.app/life/thai-no-sugar-drinks)：泰國點無糖還是甜，常因泰式奶茶、冰咖啡配方本來就加甜煉乳；不另外加糖不等於完全無含糖配料。台客在清邁說明怎麼用泰文說清楚，並整理 2026 年 2 月 11 日起九大飲料品牌「正常
+- [在泰國吃麵怎麼選麵條？7 種麵條泰文、湯麵乾麵和เกาเหลา一次看懂？](https://taike-chiangmai.vercel.app/life/thai-noodle-types)：泰國麵攤常見 7 種麵條：เส้นใหญ่寬河粉、เส้นเล็ก細河粉、เส้นหมี่米粉、บะหมี่蛋麵、วุ้นเส้น冬粉、มาม่า泡麵、บะหมี่หยก翡翠麵。台
+- [泰國餐桌上的調味料怎麼分？砂糖、魚露、辣椒粉、辣椒醋各是什麼？](https://taike-chiangmai.vercel.app/life/thai-table-condiments)：泰國吃麵桌上常見 4 罐調味料：砂糖（白色顆粒、不是鹽）、魚露（棕色液體、像醬油）、辣椒粉、辣椒醋，用來自己調整甜、鹹、辣、酸。台客在清邁整理看瓶辨認法與辣椒魚露、海鮮醬、烤肉醬，
+- [泰國拜拜供花怎麼選？拜佛、觀音、象神、四面神和拉胡神各準備什麼？](https://taike-chiangmai.vercel.app/life/thailand-flower-offerings-guide)：泰國供花依神明而異：佛祖蓮花茉莉、觀音白蓮粉紅蓮、象神與四面神萬壽菊、拉胡神八樣黑色供品、拉克希米粉紅蓮花。台客在清邁整理供奉習俗、蘭納供花筒 Suai Dok 與 Ton Lam
 
 ## 房產文章
-- [Astra Infinite 位於長康生活圈，兼具自住與投資價值的精品公寓。](https://taike-chiangmai.vercel.app/property/astra-infinite)
-- [One Plus Jedyod 7 Karnkanok 推出的 4 層低密度現房公寓，連結 Jedyod、寧曼與清邁大學](https://taike-chiangmai.vercel.app/property/one-plus-jedyod-7)
-- [Ping Live Condo 位於清邁大學生活圈，兼具自住與出租潛力的精品公寓。](https://taike-chiangmai.vercel.app/property/ping-live-condo)
-- [The Next Jedyod 4 Jedyod 成熟生活圈，僅 54 戶的小型精品公寓，兼具自住與出租潛力。](https://taike-chiangmai.vercel.app/property/the-next-jedyod-4)
+- [清邁 Astra Infinite 值得買嗎？長康位置、房型、價格與適合誰](https://taike-chiangmai.vercel.app/property/astra-infinite)：Astra Infinite 是清邁長康（Chang Klan）生活圈的精品公寓，鄰近夜市、Ping River 與古城，適合想住市中心、重視生活機能成熟度的自住與長住買方。
+- [清邁 One Plus Jedyod 7 值得買嗎？Jedyod 位置、現房房型、價格與適合誰](https://taike-chiangmai.vercel.app/property/one-plus-jedyod-7)：One Plus Jedyod 7 是 Karnkanok 在清邁 Jedyod 生活圈推出的 4 層、79 戶低密度現房公寓，步行約 8 分鐘到 MAYA，適合重視寧曼與清邁大學
+- [清邁 Ping Live Condo 值得買嗎？清邁大學生活圈、房型、價格與適合誰](https://taike-chiangmai.vercel.app/property/ping-live-condo)：Ping Live Condo 是清邁大學生活圈的 8 層、78 戶精品公寓，鄰近 Nimman 與 MAYA，適合學生、數位遊牧族、外國長住族群與在地上班族自住。
+- [清邁 The Next Jedyod 4 值得買嗎？Jedyod 位置、54 戶規劃、價格與適合誰](https://taike-chiangmai.vercel.app/property/the-next-jedyod-4)：The Next Jedyod 4 是 Ornsirin 在清邁 Jedyod 生活圈推出的 4 層、54 戶小型精品公寓，開車約 8～10 分鐘到 MAYA 與 One Nimm
