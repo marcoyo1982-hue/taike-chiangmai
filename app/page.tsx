@@ -4,6 +4,7 @@ import AboutMe from "../components/AboutMe";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HomeJsonLd } from "../components/ArticleJsonLd";
+import ArticleSearchBox from "../components/ArticleSearchBox";
 
 export const metadata: Metadata = { description: "台客在清邁由台客 Marco 經營，在清邁生活 8 年，分享清邁房產、美食、旅遊與在地生活，並提供清邁房產諮詢。LINE ID：angra308。", alternates: { canonical: "/" }, openGraph: { title: "台客在清邁｜房產與在地生活", description: "台客 Marco 在清邁生活 8 年，分享清邁房產、美食、旅遊與在地生活。LINE ID：angra308。", url: "/", images: ["/images/hero/hero-v1.jpg"] } };
 
@@ -73,6 +74,8 @@ export default function Home() {
               🌿 認識清邁 →
             </a>
           </div>
+
+          <ArticleSearchBox />
         </div>
       </main>
 
