@@ -34,7 +34,7 @@ export default function PropertyVideo({
               controls
               playsInline
               preload="none"
-              poster={video.startsWith("/") ? `/video/${slug}/cover.jpg` : `/properties/${slug}/cover.jpg`}
+              poster={video.startsWith("/video/") ? video.replace(/\.mp4$/i, ".jpg") : `/properties/${slug}/cover.jpg`}
               className="w-full h-auto"
             >
               <source
