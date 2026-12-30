@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { life } from "@/data/life";
 import LineCTA from "@/components/LineCTA";
-import RelatedArticleLinks from "@/components/RelatedArticleLinks";
+import { AuthorLine, RelatedArticles } from "@/components/ArticleMeta";
 import { site } from "@/data/site";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -56,6 +56,7 @@ export default async function LifeDetailPage({
       <p className="mt-4 text-lg text-gray-600">
         {article.subtitle}
       </p>
+      <AuthorLine date={article.date} />
       <p className="mt-4 text-sm text-gray-500">發布日期：<time dateTime={article.date}>{article.date}</time></p>
 
       <div className={showSideBySide ? "mt-10 grid items-start gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]" : undefined}>
@@ -116,12 +117,7 @@ export default async function LifeDetailPage({
         </div>
       )}
       {article.source && <p className="mt-8"><a href={article.source} className="text-emerald-700 underline">Facebook 原文</a></p>}
-      <RelatedArticleLinks
-        currentSlug={article.slug}
-        articles={life.map((item) => ({ slug: item.slug, title: item.title }))}
-        basePath="/life"
-        title="更多清邁生活文章"
-      />
+      <RelatedArticles category="生活" currentHref={`/life/${article.slug}`} />
 
       <LineCTA line={site.lineCommunity} />
     </main>
