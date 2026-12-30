@@ -11,7 +11,7 @@ import FoodRating from "@/components/FoodRating";
 import FoodRecommend from "@/components/FoodRecommend";
 import FoodVideo from "@/components/FoodVideo";
 import LineCTA from "@/components/LineCTA";
-import RelatedArticleLinks from "@/components/RelatedArticleLinks";
+import { AuthorLine, RelatedArticles } from "@/components/ArticleMeta";
 import { site } from "@/data/site";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 type Props = {
@@ -84,6 +84,8 @@ export default async function FoodDetailPage({
         {food.subtitle}
       </p>
 
+      <AuthorLine date={food.date} />
+
       <FoodRating
   rating={food.rating}
 />
@@ -137,12 +139,7 @@ export default async function FoodDetailPage({
         link={food.map}
       />
 
-      <RelatedArticleLinks
-        currentSlug={food.slug}
-        articles={foods.map((item) => ({ slug: item.slug, title: item.name }))}
-        basePath="/food"
-        title="更多清邁美食文章"
-      />
+      <RelatedArticles category="美食" currentHref={`/food/${food.slug}`} />
 
       <LineCTA line={site.lineCommunity} />
 
