@@ -4,19 +4,19 @@ import { Property } from "./types";
 const property: Property = {
   slug: "the-next-jedyod-4",
 
-  name: "The Next Jedyod 4",
+  name: "清邁 The Next Jedyod 4 值得買嗎？Jedyod 位置、54 戶規劃、價格與適合誰",
 
   subtitle: "清邁 Jedyod 生活圈",
 
-  summary: "Jedyod 成熟生活圈，僅 54 戶的小型精品公寓，兼具自住與出租潛力。",
+  summary: "The Next Jedyod 4 是 Ornsirin 在清邁 Jedyod 生活圈推出的 4 層、54 戶小型精品公寓，開車約 8～10 分鐘到 MAYA 與 One Nimman，適合不喜歡大型社區的自住與長住買方。",
 
 
   description:
-    "The Next Jedyod 4 最大的優勢不是房型，而是地點。Jedyod 近幾年已經從學生商圈逐漸發展成成熟的生活圈，開車到 MAYA、One Nimman 約 8～10 分鐘，周邊餐廳、咖啡廳、超市、健身房等生活機能都非常完整，也聚集不少清邁大學學生、數位遊牧族與長住外國人，因此一直都是租屋需求相當穩定的區域。\n\nJedyod 一直都是自住與投資兼具的熱門地段。The Next Jedyod 4 全案僅規劃 54 戶、4 層樓，相較於大型社區，住戶更單純、居住品質也更好。1 房與 2 房的規劃，無論是單身自住、小家庭，或作為出租投資，都有不錯的市場接受度。\n\n建商 Ornsirin 在清邁已推出多個住宅建案，整體規劃與施工品質都有一定口碑。如果你希望找的是生活機能成熟、未來出租需求穩定，又不喜歡戶數過多的大型社區，我認為 The Next Jedyod 4 是近期值得實地看看的建案之一。",
+    "The Next Jedyod 4 是 Ornsirin 在清邁 Jedyod 生活圈推出的小型精品公寓，全案僅 54 戶、4 層樓，1 房與 2 房、28–42 平方公尺，開車到 MAYA、One Nimman 約 8～10 分鐘，適合單身自住、小家庭，以及不喜歡戶數過多大型社區的長住買方。最新價格與可售戶別請加 LINE angra308 確認。\n\nThe Next Jedyod 4 最大的優勢不是房型，而是地點。Jedyod 近幾年已經從學生商圈逐漸發展成成熟的生活圈，開車到 MAYA、One Nimman 約 8～10 分鐘，周邊餐廳、咖啡廳、超市、健身房等生活機能都非常完整，也聚集不少清邁大學學生、數位遊牧族與長住外國人，因此周邊有學生、數位遊牧族與長住外國人帶來的租屋需求；實際租金與空置情況會依房型與市場變化，購買前建議逐戶評估。\n\nJedyod 一直都是自住族群關注的熱門地段。The Next Jedyod 4 全案僅規劃 54 戶、4 層樓，相較於大型社區，住戶更單純、居住品質也更好。1 房與 2 房的規劃，無論是單身自住或小家庭，都相對好規劃；若考慮出租，建議依房型與市場逐戶評估。\n\n建商 Ornsirin 在清邁已推出多個住宅建案，整體規劃與施工品質都有一定口碑。如果你希望找的是生活機能成熟、保留出租彈性，又不喜歡戶數過多的大型社區，我認為 The Next Jedyod 4 是近期值得實地看看的建案之一。\n\n【常見問題】\nQ：The Next Jedyod 4 在哪裡？到 MAYA 多遠？\nA：位於清邁 Jedyod 生活圈，開車到 MAYA、One Nimman 約 8～10 分鐘，到清邁國際機場約 15 分鐘。\nQ：The Next Jedyod 4 有幾戶？何時完工？\nA：全案 54 戶、4 層樓，1 房與 2 房、28–42 平方公尺，預計 2027 年 10 月 31 日完工，永久產權 Freehold。\nQ：外國人可以購買嗎？價格怎麼確認？\nA：外國人可合法購買永久產權公寓；最新價格與可售戶別請加 LINE angra308 確認。",
 
 cover: "cover.jpg",
 
-date: "2026-07-26",
+date: "2026-12-30",
 
 category: "清邁房產",
 
@@ -64,7 +64,7 @@ category: "清邁房產",
 
     size: "28–42 平方公尺",
 
-    price: "292 萬泰銖起",
+    price: "最新價格請加 LINE angra308 確認",
   },
 
   landmarks: [

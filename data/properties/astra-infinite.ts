@@ -4,19 +4,19 @@ import { Property } from "./types";
 const property: Property = {
   slug: "astra-infinite",
 
-  name: "Astra Infinite",
+  name: "清邁 Astra Infinite 值得買嗎？長康位置、房型、價格與適合誰",
 
   subtitle: "長康生活圈精品公寓",
 
-  summary: "位於長康生活圈，兼具自住與投資價值的精品公寓。",
+  summary: "Astra Infinite 是清邁長康（Chang Klan）生活圈的精品公寓，鄰近夜市、Ping River 與古城，適合想住市中心、重視生活機能成熟度的自住與長住買方。",
 
 cover: "cover.jpg",
 
-date: "2026-07-26",
+date: "2026-12-30",
 
 category: "清邁房產",
 
-description: "Astra Infinite 位於清邁長康（Chang Klan）生活圈，鄰近清邁夜市、Ping River、香格里拉酒店與古城，生活機能成熟，也是清邁觀光客與外國長住族群聚集的熱門區域。從建案出發，不論前往夜市、購物中心、醫院或清邁國際機場，交通都相當便利。\n\nChang Klan 一直都是外國人購屋與投資相當熱門的區域之一。除了生活便利之外，周邊飯店、餐廳及觀光資源完整，長期出租需求穩定，自住與投資都具有不錯的發展潛力。\n\n如果希望選擇位於市中心、生活機能成熟，並兼顧未來保值與出租需求的建案，Astra Infinite 是值得列入比較名單的一個選擇。",
+description: "Astra Infinite 是 Ornsirin 在清邁長康（Chang Klan）生活圈推出的精品公寓，鄰近清邁夜市、Ping River、香格里拉酒店與古城，房型涵蓋 Studio 至 3 房、29~94 平方公尺，適合想住市中心、重視生活機能與交通便利的自住與長住買方。最新價格與可售戶別請加 LINE angra308 確認。\n\nAstra Infinite 位於清邁長康（Chang Klan）生活圈，鄰近清邁夜市、Ping River、香格里拉酒店與古城，生活機能成熟，也是清邁觀光客與外國長住族群聚集的熱門區域。從建案出發，不論前往夜市、購物中心、醫院或清邁國際機場，交通都相當便利。\n\nChang Klan 一直都是外國人購屋與投資相當熱門的區域之一。除了生活便利之外，周邊飯店、餐廳及觀光資源完整，周邊有觀光與長住族群帶來的租屋需求；實際租金與空置情況會依房型、樓層與市場變化，購買前建議逐戶評估。\n\n如果希望選擇位於市中心、生活機能成熟，並希望保留出租彈性的建案，Astra Infinite 是值得列入比較名單的一個選擇。\n\n【常見問題】\nQ：Astra Infinite 在清邁哪裡？\nA：位於長康（Chang Klan）生活圈，鄰近清邁夜市、Ping River、香格里拉酒店與古城，前往購物中心、醫院與清邁國際機場都相當便利。\nQ：Astra Infinite 有哪些房型？何時完工？\nA：Studio、1 房、1+1 房、2 房與 3 房，29~94 平方公尺，全案 421 戶，預計 2028 年 7 月完工，永久產權 Freehold。\nQ：外國人可以購買嗎？價格怎麼確認？\nA：外國人可依法購買泰國永久產權（Freehold）公寓；最新價格與可售戶別請加 LINE angra308 確認。",
 
   videos: [
   "video1.mp4","video2.mp4","video3.mp4"
@@ -47,7 +47,7 @@ info: {
 
   completion: "2028/07",
 
-  floors: "16h層",
+  floors: "16 層",
 
   units: "421戶",
 
@@ -55,7 +55,7 @@ info: {
 
   size: "29~94平方公尺",
 
-  price: "272~1000萬泰銖",
+  price: "最新價格請加 LINE angra308 確認",
 },
   landmarks: [],
 

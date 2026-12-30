@@ -2,11 +2,13 @@ import { Food } from "./types";
 
 const food: Food = {
   slug: "caramellow-cafe",
-  name: "Caramellow Cafe",
+  name: "清邁哪間咖啡廳適合久坐工作？Caramellow Cafe 花園座位待一下午",
   category: "咖啡廳",
-  subtitle: "在清邁，有些咖啡廳坐一小時就想走；這間我可以待一整個下午。",
-  summary: "一間被花園綠意包圍、適合喝咖啡、工作與放鬆待上一下午的清邁咖啡廳。",
-  description: `在清邁，有些咖啡廳坐一小時就想走；這間我可以待一整個下午。
+  subtitle: "清邁 Mahidol Road 223 號花園咖啡廳，每日 09:00–19:00，空間寬敞適合帶筆電久坐工作。",
+  summary: "台客在清邁推薦：Caramellow Cafe 位於 223 Mahidol Road，被花園綠意包圍，有咖啡、甜點與餐點，停車方便，適合數位遊牧待一整個下午。",
+  description: `Caramellow Cafe 在清邁 Mahidol Road 223 號，是一間被花園綠意包圍的咖啡廳，每日 09:00–19:00 營業，賣咖啡、甜點和餐點，空間寬敞、停車方便，特別適合帶筆電久坐工作。價格與營業時間以現場為準。
+
+在清邁，有些咖啡廳坐一小時就想走；這間我可以待一整個下午。
 
 清邁咖啡廳真的多到喝不完，但我自己會不會再去，看的其實不只是咖啡好不好喝。
 
@@ -46,9 +48,20 @@ Caramellow Cafe｜Chiang Mai
 
 有時候，生活跟工作真的不用分得那麼開。
 
-你們去咖啡廳會喜歡這種可以舒服久坐的，還是喝完咖啡就走的類型？`,
+你們去咖啡廳會喜歡這種可以舒服久坐的，還是喝完咖啡就走的類型？
+
+常見問題
+
+Q：Caramellow Cafe 在哪裡、營業時間幾點？
+A：在 223 Mahidol Road, Pa Daet, Mueang Chiang Mai，每日 09:00–19:00。
+
+Q：Caramellow Cafe 適合帶筆電工作嗎？
+A：適合。桌面夠用、椅子舒服、空間寬敞，久坐不會有壓力，累了還能到外面的花園走走。
+
+Q：開車去方便嗎？
+A：方便，停車在清邁算是很加分的一點。`,
   cover: "cover.jpg",
-  date: "2026-09-15",
+  date: "2026-12-30",
   rating: "台客推薦",
   gallery: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15"],
   map: "https://www.google.com/maps/search/?api=1&query=Caramellow+Cafe%2C+223+Mahidol+Road%2C+Chiang+Mai",

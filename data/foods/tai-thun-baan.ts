@@ -2,16 +2,13 @@ import { Food } from "./types";
 
 const food: Food = {
   slug: "tai-thun-baan",
-
-  name: "Tai Thun Baan",
-
+  name: "清邁老宅早餐店推薦哪間？Tai Thun Baan ใต้ถุนบ้าน 低頭吃早餐",
   category: "泰北料理",
+  subtitle: "清邁 Chang Moi Kao Rd 59, 1-2 號老宅早餐店，每日 06:30–14:00，價格帶約 100–200 泰銖。",
+  summary: "台客在清邁推薦：Tai Thun Baan（ใต้ถุนบ้าน）把老宅一樓改成早餐店，必點豬肉粥加蛋、平底鍋煎蛋、蒸吐司香蘭咖椰醬與美式柳橙咖啡，身高高的人記得低頭。",
+  description: `Tai Thun Baan（ใต้ถุนบ้าน）在清邁 Chang Moi Kao Rd 59, 1-2 號，是一間把老宅一樓改建的泰式早餐店，每日 06:30–14:00 營業，價格帶約 100–200 泰銖，賣豬肉粥、平底鍋煎蛋、蒸吐司與咖啡。價格與營業時間以現場為準。
 
-  subtitle: "店名「ใต้ถุนบ้าน」在泰文就是「房子底下」的意思，整間店真的就是把老宅一樓改造成早餐店，保留木窗、老家具和復古檯燈，坐在裡面有種回到老家吃早餐的感覺。",
-
-summary: "老宅改建的泰式早餐店，保留最純粹的清邁生活感，一頓早餐就能感受到這座城市慢下來的節奏。",
-
-    description: `🥣 不是網紅店，也沒有排隊人潮。🌿 但我覺得，這才是我最喜歡的清邁早餐。
+🥣 不是網紅店，也沒有排隊人潮。🌿 但我覺得，這才是我最喜歡的清邁早餐。
 
 「我身高180公分，在清邁吃早餐居然差點撞到頭。」
 
@@ -77,31 +74,30 @@ summary: "老宅改建的泰式早餐店，保留最純粹的清邁生活感，�
 
 ❓如果下次來清邁，你會想來這種老宅早餐店慢慢吃一頓？
 
-還是比較喜歡飯店 Buffet 呢？`,
+還是比較喜歡飯店 Buffet 呢？
 
+常見問題
+
+Q：Tai Thun Baan 在哪裡、營業時間幾點？
+A：在清邁 Chang Moi Kao Rd 59, 1-2 號，每日 06:30–14:00。
+
+Q：Tai Thun Baan 推薦點什麼？
+A：豬肉粥加蛋、平底鍋煎蛋、蒸吐司＋香蘭咖椰醬、美式柳橙咖啡。
+
+Q：去 Tai Thun Baan 有什麼要注意？
+A：老宅天花板很低，入口貼有「WARNING－Mind your head」，身高高的人記得低頭。`,
   cover: "cover.jpg",
-
-  date: "2026-07-26",
-
+  date: "2026-12-30",
   rating: "★★★★★",
-
   gallery: ["01", "02", "03", "04"],
-
   map: "https://maps.app.goo.gl/HpsNZFCZLxGEsLWW8",
-
-  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3777.1426188568958!2d98.99277127415934!3d18.791796460835144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3b1eb73bcfc9%3A0xd5900dcc3e547009!2sTai%20Thun%20Baan!5e0!3m2!1szh-TW!2sth!4v1785050032219!5m2!1szh-TW!2sth",
+  embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3777.1426188568958!2d98.99277127415934!3d18.791796460835144!2m3!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3b1eb73bcfc9%3A0xd5900dcc3e547009!2sTai%20Thun%20Baan!5e0!3m2!1szh-TW!2sth!4v1785050032219!5m2!1szh-TW!2sth",
   address: "59, 1-2 Chang Moi Kao Rd, Tambon Si Phum, Mueang Chiang Mai District, Chiang Mai 50300",
-
-  openingHours: "06:30–14:00",
-
+  openingHours: "每日 06:30–14:00",
   phone: "0864075460",
-
-price: "100~200",
-
-  recommend: [],
-
+  price: "100–200 泰銖",
+  recommend: ["豬肉粥（加蛋）", "平底鍋煎蛋", "蒸吐司＋香蘭咖椰醬", "美式柳橙咖啡"],
   tags: [],
-
   youtube: "",
 };
 

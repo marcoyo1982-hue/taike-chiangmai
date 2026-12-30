@@ -4,19 +4,19 @@ import { Property } from "./types";
 const property: Property = {
   slug: "ping-live-condo",
 
-  name: "Ping Live Condo",
+  name: "清邁 Ping Live Condo 值得買嗎？清邁大學生活圈、房型、價格與適合誰",
 
   subtitle: "清邁大學精品公寓",
 
-  summary: "位於清邁大學生活圈，兼具自住與出租潛力的精品公寓。",
+  summary: "Ping Live Condo 是清邁大學生活圈的 8 層、78 戶精品公寓，鄰近 Nimman 與 MAYA，適合學生、數位遊牧族、外國長住族群與在地上班族自住。",
 
 cover: "cover.jpg",
 
-date: "2026-07-26",
+date: "2026-12-30",
 
 category: "清邁房產",
 
-  description: "Ping Live Condo 位於清邁大學附近的生活圈，鄰近 Nimman、MAYA、Huay Kaew 路與清邁大學，生活機能相當成熟。周邊餐廳、咖啡廳、便利商店、健身房一應俱全，日常生活十分方便，開車前往古城、尼曼商圈或市區也都不遠。\n\n依我在清邁帶客戶看房的經驗，這一區一直都是清邁相當受歡迎的自住與出租區域。除了有清邁大學帶來穩定的租屋需求，也吸引不少數位遊牧族、外國長住族群及在地上班族，因此無論是自住還是長期出租，都有不錯的市場接受度。\n\n如果你的預算希望控制在市中心新建案的範圍內，又想兼顧生活品質、交通便利及未來出租潛力，我認為 Ping Live Condo 是值得列入比較名單的一個建案。",
+  description: "Ping Live Condo 是 Dream Nation 在清邁大學附近生活圈（Chang Phueak）推出的精品公寓，全案 8 層、78 戶，房型涵蓋 Studio、1 房與 2 房、28~56 平方公尺，鄰近 Nimman、MAYA 與 Huay Kaew 路，適合學生、數位遊牧族、外國長住族群與在地上班族。最新價格與可售戶別請加 LINE angra308 確認。\n\nPing Live Condo 位於清邁大學附近的生活圈，鄰近 Nimman、MAYA、Huay Kaew 路與清邁大學，生活機能相當成熟。周邊餐廳、咖啡廳、便利商店、健身房一應俱全，日常生活十分方便，開車前往古城、尼曼商圈或市區也都不遠。\n\n依我在清邁帶客戶看房的經驗，這一區一直都是清邁相當受歡迎的自住與出租區域。除了有清邁大學帶來穩定的租屋需求，也吸引不少數位遊牧族、外國長住族群及在地上班族，因此自住族群與租客來源相對多元；實際租金與空置情況會依房型與市場變化，購買前建議逐戶評估。\n\n如果你的預算希望控制在市中心新建案的範圍內，又想兼顧生活品質、交通便利及保留出租彈性，我認為 Ping Live Condo 是值得列入比較名單的一個建案。\n\n【常見問題】\nQ：Ping Live Condo 在哪裡？到清邁大學多遠？\nA：位於 Chang Phueak、清邁大學附近生活圈，騎車到清邁大學約 2 分鐘、MAYA 約 5 分鐘、One Nimman 約 9 分鐘。\nQ：Ping Live Condo 有哪些房型？何時完工？\nA：Studio、1 房與 2 房，28~56 平方公尺，全案 78 戶、8 層樓，2025 年 2 月 28 日完工，永久產權 Freehold。\nQ：外國人可以購買嗎？價格怎麼確認？\nA：外國人可依法購買泰國永久產權（Freehold）公寓；最新價格與可售戶別請加 LINE angra308 確認。",
 
   videos: [
   "video1.mp4",
@@ -55,7 +55,7 @@ info: {
 
   size: "28~56平方公尺",
 
-  price: "190萬泰銖起",
+  price: "最新價格請加 LINE angra308 確認",
 },
   landmarks: [
   {
