@@ -14,6 +14,57 @@ import ConsultantCard from "@/components/ConsultantCard";
 import { AuthorLine, RelatedArticles } from "@/components/ArticleMeta";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
 
+
+type FaqItem = { question: string; answer: string };
+
+function splitDescriptionFaq(description: string): {
+  body: string;
+  faqs: FaqItem[];
+} {
+  const marker = "【常見問題】";
+  const idx = description.indexOf(marker);
+  if (idx === -1) return { body: description, faqs: [] };
+  const body = description.slice(0, idx).trimEnd();
+  const rest = description.slice(idx + marker.length);
+  const faqs: FaqItem[] = [];
+  let q: string | null = null;
+  let a: string[] = [];
+  const flush = () => {
+    if (q && a.join(" ").trim()) {
+      faqs.push({ question: q, answer: a.join(" ").replace(/\s+/g, " ").trim() });
+    }
+    q = null;
+    a = [];
+  };
+  for (const raw of rest.split("\n")) {
+    const line = raw.trim();
+    const qm = line.match(/^Q[:：]\s*(.+)$/);
+    const am = line.match(/^A[:：]\s*(.+)$/);
+    if (qm) {
+      flush();
+      q = qm[1].trim();
+    } else if (am && q) {
+      a.push(am[1].trim());
+    } else if (q && a.length && line) {
+      a.push(line);
+    }
+  }
+  flush();
+  return { body, faqs };
+}
+
+function mergeFaqs(...groups: FaqItem[][]): FaqItem[] {
+  const map = new Map<string, FaqItem>();
+  for (const item of groups.flat()) {
+    const key = item.question.replace(/[\s？?。．.、，,：:]/g, "");
+    const existing = map.get(key);
+    if (!existing || item.answer.length > existing.answer.length) {
+      map.set(key, item);
+    }
+  }
+  return [...map.values()];
+}
+
 type Props = {
   params: Promise<{
     slug: string;
@@ -69,9 +120,13 @@ export default async function PropertyDetailPage({
     notFound();
   }
 
+  const { body: descriptionBody, faqs: inlineFaqs } =
+    splitDescriptionFaq(property.description);
+  const mergedFaqs = mergeFaqs(inlineFaqs, property.faqs ?? []);
+
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
-      <ArticleJsonLd title={property.name} description={property.summary} image={`/properties/${property.slug}/cover.jpg`} date={property.date} url={`/property/${property.slug}`} body={property.description} />
+      <ArticleJsonLd title={property.name} description={property.summary} image={`/properties/${property.slug}/cover.jpg`} date={property.date} url={`/property/${property.slug}`} body={descriptionBody} faqs={mergedFaqs} />
 
       <Breadcrumb title={property.name} />
 
@@ -97,7 +152,7 @@ export default async function PropertyDetailPage({
 <p className="mt-4 text-sm text-gray-500">資料發布：<time dateTime={property.date}>{property.date}</time>。價格與可售戶別請洽詢確認。</p>
 <PropertyInquiry name={property.name} slug={property.slug} line={property.personalLine} />
 <p className="mt-8 leading-8 text-gray-700 whitespace-pre-line">
-        {property.description}
+        {descriptionBody}
       </p>
 
       <Gallery
@@ -138,7 +193,7 @@ export default async function PropertyDetailPage({
       />
 
       <FAQ
-        faqs={property.faqs}
+        faqs={mergedFaqs}
       />
 
       <RelatedArticles category="房產" currentHref={`/property/${property.slug}`} />

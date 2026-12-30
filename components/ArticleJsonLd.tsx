@@ -37,6 +37,7 @@ export default function ArticleJsonLd(props: {
   date?: string;
   url: string;
   body?: string;
+  faqs?: { question: string; answer: string }[];
 }) {
   const article = {
     "@context": "https://schema.org",
@@ -61,7 +62,15 @@ export default function ArticleJsonLd(props: {
     inLanguage: "zh-Hant",
   };
 
-  const faq = parseFaq(props.body);
+  const faqMap = new Map<string, { question: string; answer: string }>();
+  for (const item of [...parseFaq(props.body), ...(props.faqs ?? [])]) {
+    const key = item.question.replace(/[\s？?。．.、，,：:]/g, "");
+    const existing = faqMap.get(key);
+    if (!existing || item.answer.length > existing.answer.length) {
+      faqMap.set(key, item);
+    }
+  }
+  const faq = [...faqMap.values()];
   const faqPage =
     faq.length > 0
       ? {
