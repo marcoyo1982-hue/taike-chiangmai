@@ -2,7 +2,7 @@ import AboutMe from "@/components/AboutMe";
 import { site } from "@/data/site";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "關於台客｜清邁生活與房產諮詢", description: "認識住在清邁的台客，了解房產諮詢前可以準備哪些需求。", alternates: { canonical: "/about" }, openGraph: { title: "關於台客", description: "分享清邁生活，陪你了解合適的房產與生活圈。", images: ["/images/about/taike-v2.jpg"] } };
+export const metadata: Metadata = { title: "關於台客 Marco｜清邁生活與房產諮詢", description: "台客在清邁由 Marco 經營，在清邁生活 8 年的台灣房產顧問，曾受 TVBS 全球 Focus 與工商時報專訪，提供清邁房產買賣、法規諮詢與代管服務。LINE ID：angra308。", alternates: { canonical: "/about" }, openGraph: { title: "關於台客 Marco｜台客在清邁", description: "在清邁生活 8 年的台灣房產顧問 Marco，分享清邁生活、美食與房產經驗。", images: ["/images/about/taike-v2.jpg"] } };
 
 export default function AboutPage() {
   return (
