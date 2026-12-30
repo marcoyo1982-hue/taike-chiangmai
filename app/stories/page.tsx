@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "清邁怪談｜素帖山，別往樹上照・樓下在曬什麼｜台客在清邁",
   description: "閱讀最新 EP.06《素帖山，別往樹上照》43 頁完整漫畫，以及 EP.05《樓下在曬什麼》等台客原創怪談。",
   alternates: { canonical: "/stories" },
-  openGraph: { title: "台客怪談 EP.06｜素帖山，別往樹上照", description: "每一個怪談，都有自己的規則。43 頁完整黑白漫畫現已上線。", url: "/stories", images: ["/stories/ep06/P01.png"] },
+  openGraph: { title: "台客怪談 EP.06｜素帖山，別往樹上照", description: "每一個怪談，都有自己的規則。43 頁完整黑白漫畫現已上線。", url: "/stories", images: ["/og/stories"] },
 };
 
 export default function StoriesPage() {
