@@ -36,7 +36,7 @@ Q：有中文菜單嗎？
 A：可以向店員索取中文菜單。
 
 想知道更多清邁美食與生活資訊，歡迎追蹤「台客在清邁」，或加 LINE ID：angra308 聊聊。`,
-  cover: "/images/articles/khaosoi.jpg",
+  cover: "/images/covers/mooyim-jimjum-hotpot.svg",
   date: "2026-12-30",
   rating: "台客推薦",
   gallery: [],
