@@ -6,6 +6,7 @@ import { site } from "@/data/site";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/Breadcrumb";
 import ArticleBody from "@/components/ArticleBody";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
 import Image from "next/image";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -46,6 +47,7 @@ export default async function LifeDetailPage({
 
   return (
     <main className="mx-auto max-w-5xl px-6 py-16">
+      <ArticleJsonLd title={article.title} description={article.summary} image={(article.cover.startsWith("/") ? article.cover : `/images/life/${article.slug}/${article.cover}`)} date={article.date} url={`/life/${article.slug}`} body={[article.description, ...(article.sections?.map((section) => section.text) ?? [])].filter(Boolean).join("\n")} />
       <Breadcrumb title={article.title} category={{ name: "生活", href: "/life" }} />
       <h1 className="text-3xl leading-snug font-bold sm:text-5xl">
         {article.title}

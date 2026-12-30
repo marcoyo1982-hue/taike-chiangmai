@@ -1,4 +1,5 @@
 import AboutMe from "@/components/AboutMe";
+import { BrandJsonLd } from "@/components/ArticleJsonLd";
 import { site } from "@/data/site";
 import type { Metadata } from "next";
 
@@ -7,6 +8,7 @@ export const metadata: Metadata = { title: "關於台客 Marco｜清邁生活與
 export default function AboutPage() {
   return (
     <main className="pt-16">
+      <BrandJsonLd />
       <h1 className="mx-auto max-w-6xl px-6 text-3xl font-bold sm:text-5xl">認識台客在清邁</h1>
       <AboutMe />
       <section className="mx-auto max-w-6xl px-6 pb-20">

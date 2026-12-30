@@ -13,6 +13,7 @@ import FoodVideo from "@/components/FoodVideo";
 import LineCTA from "@/components/LineCTA";
 import RelatedArticleLinks from "@/components/RelatedArticleLinks";
 import { site } from "@/data/site";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
 type Props = {
   params: Promise<{
     slug: string;
@@ -69,6 +70,7 @@ export default async function FoodDetailPage({
 
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
+      <ArticleJsonLd title={food.name} description={food.summary} image={(food.cover.startsWith("/") ? food.cover : `/images/foods/${food.slug}/${food.cover}`)} date={food.date} url={`/food/${food.slug}`} body={food.description} />
 
       <Breadcrumb
         title={food.name} category={{ name: "美食", href: "/food" }}

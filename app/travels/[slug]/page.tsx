@@ -9,6 +9,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import Gallery from "@/components/Gallery";
 import LineCTA from "@/components/LineCTA";
 import { site } from "@/data/site";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 type Props = {
   params: Promise<{
@@ -47,6 +48,7 @@ export default async function TravelDetailPage({
 
   return (
     <main className="mx-auto max-w-5xl px-6 py-16">
+      <ArticleJsonLd title={travel.name} description={travel.subtitle} image={(travel.cover.startsWith("/") ? travel.cover : `/travels/${travel.slug}/${travel.cover}`)} date={travel.date} url={`/travels/${travel.slug}`} body={[travel.description, ...(travel.sections?.map((section) => section.text) ?? [])].filter(Boolean).join("\n")} />
 <Breadcrumb
   title={travel.name} category={{ name: "旅遊", href: "/travels" }}
 />

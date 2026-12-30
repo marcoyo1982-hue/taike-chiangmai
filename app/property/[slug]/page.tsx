@@ -12,6 +12,7 @@ import PdfDownload from "@/components/PdfDownload";
 import FAQ from "@/components/FAQ";
 import ConsultantCard from "@/components/ConsultantCard";
 import RelatedProperties from "@/components/RelatedProperties";
+import ArticleJsonLd from "@/components/ArticleJsonLd";
 
 type Props = {
   params: Promise<{
@@ -70,6 +71,7 @@ export default async function PropertyDetailPage({
 
   return (
     <main className="mx-auto max-w-7xl px-6 py-12">
+      <ArticleJsonLd title={property.name} description={property.summary} image={`/properties/${property.slug}/cover.jpg`} date={property.date} url={`/property/${property.slug}`} body={property.description} />
 
       <Breadcrumb title={property.name} />
 
