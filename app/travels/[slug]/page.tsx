@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!travel) return {};
   return { title: `${travel.name}｜台客在清邁`, description: travel.subtitle,
     alternates: { canonical: `/travels/${slug}` },
-    openGraph: { title: travel.name, description: travel.subtitle, type: "article", url: `/travels/${slug}`, images: [`/travels/${slug}/${travel.cover}`] },
+    openGraph: { title: travel.name, description: travel.subtitle, type: "article", url: `/travels/${slug}`, images: [(travel.cover.startsWith("/") ? travel.cover : `/travels/${slug}/${travel.cover}`)] },
   };
 }
 export default async function TravelDetailPage({
@@ -59,7 +59,7 @@ export default async function TravelDetailPage({
       </p>
 
       <img
-        src={`/travels/${travel.slug}/${travel.cover}`}
+        src={(travel.cover.startsWith("/") ? travel.cover : `/travels/${travel.slug}/${travel.cover}`)}
         alt={travel.name}
         className="mt-10 h-auto w-full rounded-3xl"
       />
@@ -101,7 +101,7 @@ export default async function TravelDetailPage({
       </section>
 
       {travel.video && (
-        <video controls playsInline preload="metadata" aria-label={travel.name} poster={`/travels/${slug}/${travel.cover}`} src={`/travels/${slug}/${travel.video}`} className="mx-auto mt-10 max-h-[80vh] max-w-full rounded-2xl" />
+        <video controls playsInline preload="metadata" aria-label={travel.name} poster={(travel.cover.startsWith("/") ? travel.cover : `/travels/${slug}/${travel.cover}`)} src={`/travels/${slug}/${travel.video}`} className="mx-auto mt-10 max-h-[80vh] max-w-full rounded-2xl" />
       )}
       {travel.sources?.length ? (
         <ul className="mt-8 space-y-2">

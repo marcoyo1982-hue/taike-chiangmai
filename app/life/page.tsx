@@ -21,7 +21,7 @@ export default function LifePage() {
             className="overflow-hidden rounded-3xl border bg-white shadow-sm hover:shadow-lg"
           >
             <img
-              src={`/images/life/${article.slug}/${article.cover}`}
+              src={(article.cover.startsWith("/") ? article.cover : `/images/life/${article.slug}/${article.cover}`)}
               alt={article.title}
               className={`h-56 w-full ${article.sections || article.preserveMedia ? "bg-stone-100 object-contain" : "object-cover"}`}
             />

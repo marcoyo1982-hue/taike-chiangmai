@@ -48,7 +48,7 @@ export async function generateMetadata({
       title: `${food.name}｜台客在清邁`,
       description: food.summary,
       images: [
-        `/images/foods/${food.slug}/${food.cover}`,
+        (food.cover.startsWith("/") ? food.cover : `/images/foods/${food.slug}/${food.cover}`),
       ],
     },
   };
@@ -89,7 +89,7 @@ export default async function FoodDetailPage({
 <img
 
       
-        src={`/images/foods/${food.slug}/${food.cover}`}
+        src={(food.cover.startsWith("/") ? food.cover : `/images/foods/${food.slug}/${food.cover}`)}
         alt={food.name}
         className="mt-10 h-auto w-full rounded-3xl"
       />

@@ -9,8 +9,16 @@ import chiangMaiMarkets2026 from "./chiang-mai-markets-2026";
 import thailandEntryRules2026 from "./thailand-entry-rules-2026";
 import watMaeKaetNoi from "./wat-mae-kaet-noi";
 import chiangMaiSundayMarket from "./chiang-mai-sunday-market";
+import chiangMaiLuggageStorage from "./chiang-mai-luggage-storage";
+import chiangMaiNewYearLanternBan from "./chiang-mai-new-year-lantern-ban";
+import thaPhaeGateHistory from "./tha-phae-gate-history";
+import watChediLuangBrokenStupa from "./wat-chedi-luang-broken-stupa";
 
 export const travels = [
+  chiangMaiLuggageStorage,
+  chiangMaiNewYearLanternBan,
+  thaPhaeGateHistory,
+  watChediLuangBrokenStupa,
   airport,
   stay,
   yiPeng,

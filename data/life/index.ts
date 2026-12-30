@@ -7,8 +7,10 @@ import breakfast from "./chiang-mai-breakfast";
 import hotFoodPlasticBags from "./hot-food-plastic-bags";
 import chiangmaiChange from "./chiangmai-change";
 import chiangmaiRedTruck from "./chiangmai-red-truck";
+import taiwaneseBuyingProperty from "./taiwanese-buying-property-chiang-mai";
 
 export const life = [
+  taiwaneseBuyingProperty,
   ...facebookGuides,
   doubleParking,
   flowerOfferings,

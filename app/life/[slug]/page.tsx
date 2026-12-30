@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${article.title}｜台客在清邁`, description: article.summary,
     alternates: { canonical: `/life/${slug}` },
-    openGraph: { title: article.title, description: article.summary, type: "article", url: `/life/${slug}`, images: [`/images/life/${slug}/${article.cover}`] },
+    openGraph: { title: article.title, description: article.summary, type: "article", url: `/life/${slug}`, images: [(article.cover.startsWith("/") ? article.cover : `/images/life/${slug}/${article.cover}`)] },
   };
 }
 
@@ -59,14 +59,14 @@ export default async function LifeDetailPage({
       <div className={showSideBySide ? "mt-10 grid items-start gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]" : undefined}>
         <div className="min-w-0">
           {(article.source && article.video && !article.gallery.length) || ["chiangmai-cost-of-living-real-budget", "thailand-flower-offerings-guide"].includes(article.slug) ? null : article.sections ? <Image
-          src={`/images/life/${article.slug}/${article.cover}`}
+          src={(article.cover.startsWith("/") ? article.cover : `/images/life/${article.slug}/${article.cover}`)}
           alt={article.title}
           width={1122}
           height={1402}
           sizes="(max-width: 768px) 100vw, 672px"
           className="mx-auto mt-10 h-auto w-full max-w-2xl rounded-2xl"
         /> : <img
-            src={`/images/life/${article.slug}/${article.cover}`}
+            src={(article.cover.startsWith("/") ? article.cover : `/images/life/${article.slug}/${article.cover}`)}
             alt={article.title}
             className={article.preserveMedia ? "mx-auto h-auto w-full max-w-lg rounded-3xl object-contain" : "mt-10 max-h-[500px] w-full rounded-3xl object-cover"}
           />}
@@ -99,7 +99,7 @@ export default async function LifeDetailPage({
       )}
 
       {article.video && (
-        <video controls playsInline preload="metadata" aria-label={article.title} poster={`/images/life/${slug}/${article.cover}`} src={`/images/life/${slug}/${article.video}`} className="mx-auto mt-10 block max-h-[80vh] max-w-full rounded-2xl" />
+        <video controls playsInline preload="metadata" aria-label={article.title} poster={(article.cover.startsWith("/") ? article.cover : `/images/life/${slug}/${article.cover}`)} src={`/images/life/${slug}/${article.video}`} className="mx-auto mt-10 block max-h-[80vh] max-w-full rounded-2xl" />
       )}
       {article.facebookVideo && (
         <div className="mx-auto mt-10 max-w-[360px]">

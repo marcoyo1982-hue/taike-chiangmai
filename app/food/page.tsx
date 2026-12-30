@@ -23,7 +23,7 @@ export default function FoodPage() {
             className="group overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl"
           >
             <img
-              src={`/images/foods/${food.slug}/${food.cover}`}
+              src={(food.cover.startsWith("/") ? food.cover : `/images/foods/${food.slug}/${food.cover}`)}
               alt={food.name}
               className="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
             />
