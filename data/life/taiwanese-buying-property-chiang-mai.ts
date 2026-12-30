@@ -36,7 +36,7 @@ A：外國人配額、管理費、付款方式，以及當期售價與可售戶�
 
 想了解清邁建案與長住生活，歡迎追蹤「台客在清邁」，或加 LINE ID：angra308 聊聊。`,
   category: "房產知識",
-  cover: "/images/articles/property.jpg",
+  cover: "/images/covers/taiwanese-buying-property-chiang-mai.svg",
   gallery: [],
   date: "2026-12-30",
   tags: ["清邁買房", "外國人配額", "台灣人買房", "台客在清邁"],
