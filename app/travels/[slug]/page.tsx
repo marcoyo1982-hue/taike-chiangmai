@@ -10,6 +10,7 @@ import Gallery from "@/components/Gallery";
 import LineCTA from "@/components/LineCTA";
 import { site } from "@/data/site";
 import ArticleJsonLd from "@/components/ArticleJsonLd";
+import { AuthorLine, RelatedArticles } from "@/components/ArticleMeta";
 
 type Props = {
   params: Promise<{
@@ -59,6 +60,8 @@ export default async function TravelDetailPage({
       <p className="mt-4 text-lg text-gray-600">
         {travel.subtitle}
       </p>
+
+      <AuthorLine date={travel.date} />
 
       <img
         src={(travel.cover.startsWith("/") ? travel.cover : `/travels/${travel.slug}/${travel.cover}`)}
@@ -123,6 +126,8 @@ export default async function TravelDetailPage({
           link={travel.map}
         />
       )}
+
+      <RelatedArticles category="旅遊" currentHref={`/travels/${travel.slug}`} />
 
       {(travel.map || travel.embed) && <LineCTA line={site.lineCommunity} />}
     </main>
