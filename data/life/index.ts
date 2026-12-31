@@ -8,10 +8,8 @@ import hotFoodPlasticBags from "./hot-food-plastic-bags";
 import chiangmaiChange from "./chiangmai-change";
 import chiangmaiRedTruck from "./chiangmai-red-truck";
 import chiangMaiPropertyGuide from "./chiang-mai-property-guide";
-import astraLivingCircle from "./astra-wellnest-mahidol-living-circle";
 
 export const life = [
-  astraLivingCircle,
   chiangMaiPropertyGuide,
   ...facebookGuides,
   doubleParking,
