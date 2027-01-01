@@ -8,9 +8,11 @@ import hotFoodPlasticBags from "./hot-food-plastic-bags";
 import chiangmaiChange from "./chiangmai-change";
 import chiangmaiRedTruck from "./chiangmai-red-truck";
 import chiangMaiPropertyGuide from "./chiang-mai-property-guide";
+import chiangMaiTm30 from "./chiang-mai-tm30-90-day-report";
 
 export const life = [
   chiangMaiPropertyGuide,
+  chiangMaiTm30,
   ...facebookGuides,
   doubleParking,
   flowerOfferings,
