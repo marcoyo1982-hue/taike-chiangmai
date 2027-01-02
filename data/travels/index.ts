@@ -1,3 +1,4 @@
+import chiangMaiFlowerFestival2027 from "./chiang-mai-flower-festival-2027";
 import airport from "./chiang-mai-airport-transfer";
 import chiangMaiMotorbikeRental from "./chiang-mai-motorbike-rental";
 import chiangMaiNewYear2027Greeting from "./chiang-mai-new-year-2027-greeting";
@@ -17,6 +18,7 @@ import thaPhaeGateHistory from "./tha-phae-gate-history";
 import watChediLuangBrokenStupa from "./wat-chedi-luang-broken-stupa";
 
 export const travels = [
+  chiangMaiFlowerFestival2027,
   chiangMaiNewYear2027Greeting,
   chiangMaiMotorbikeRental,
   chiangMaiLuggageStorage,
